@@ -36,9 +36,9 @@
         }
 
         header {
-            padding: 30px 40px;
+            padding: 25px 40px;
             border-bottom: 1px solid var(--glass-border);
-            background: rgba(0, 0, 0, 0.6);
+            background: rgba(0, 0, 0, 0.65);
             backdrop-filter: blur(15px);
             z-index: 100;
             position: sticky;
@@ -95,14 +95,14 @@
             font-family: 'Outfit', sans-serif;
             font-size: 0.9rem;
             outline: none;
-            width: 260px;
+            width: 280px;
             transition: all 0.3s ease;
         }
 
         .search-input:focus {
             border-color: var(--accent-gold);
             background: rgba(255, 255, 255, 0.08);
-            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
         }
 
         /* Stats bar */
@@ -175,7 +175,7 @@
         /* Character Grid */
         #character-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
             gap: 25px;
         }
 
@@ -184,39 +184,42 @@
             border: 1px solid var(--glass-border);
             border-radius: 16px;
             overflow: hidden;
-            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
             display: flex;
             flex-direction: column;
             cursor: pointer;
             position: relative;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
         }
 
         .card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
             border-color: var(--accent-gold);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px rgba(212, 175, 55, 0.15);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(212, 175, 55, 0.15);
         }
 
         .card-thumb {
             width: 100%;
             height: 280px;
-            background: rgba(0, 0, 0, 0.4);
+            background: radial-gradient(circle, rgba(20, 53, 55, 0.25) 0%, rgba(0, 0, 0, 0.5) 100%);
             display: flex;
             align-items: center;
             justify-content: center;
             position: relative;
             overflow: hidden;
+            padding: 10px;
         }
 
         .card-thumb img {
-            max-width: 90%;
-            max-height: 90%;
+            width: 100%;
+            height: 100%;
             object-fit: contain;
-            transition: transform 0.3s ease;
+            object-position: center;
+            transition: transform 0.4s ease;
         }
 
         .card:hover .card-thumb img {
-            transform: scale(1.05);
+            transform: scale(1.06);
         }
 
         .card-body {
@@ -224,6 +227,7 @@
             display: flex;
             flex-direction: column;
             gap: 8px;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8));
             flex: 1;
         }
 
@@ -241,13 +245,149 @@
         }
 
         .badge {
-            background: rgba(212, 175, 55, 0.1);
+            background: rgba(212, 175, 55, 0.12);
             color: var(--accent-gold);
-            padding: 3px 8px;
+            padding: 3px 10px;
             border-radius: 6px;
-            font-size: 0.75rem;
-            border: 1px solid rgba(212, 175, 55, 0.2);
+            font-size: 0.72rem;
+            border: 1px solid rgba(212, 175, 55, 0.25);
             align-self: flex-start;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Lightbox Modal CSS */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.88);
+            backdrop-filter: blur(12px);
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox-modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .lightbox-content-container {
+            position: relative;
+            max-width: 900px;
+            width: 90%;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            background: rgba(10, 15, 18, 0.95);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.15);
+            transform: scale(0.92);
+            transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+            overflow-y: auto;
+        }
+
+        .lightbox-modal.active .lightbox-content-container {
+            transform: scale(1);
+        }
+
+        .lightbox-img-wrapper {
+            width: 100%;
+            max-height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle, rgba(20, 53, 55, 0.3) 0%, rgba(0, 0, 0, 0.4) 100%);
+            border-radius: 12px;
+            padding: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 48vh;
+            object-fit: contain;
+            filter: drop-shadow(0 10px 25px rgba(0,0,0,0.7));
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            color: #ccc;
+            font-size: 32px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+            z-index: 1010;
+            line-height: 1;
+        }
+
+        .lightbox-close:hover {
+            color: var(--accent-gold);
+        }
+
+        .lightbox-caption {
+            text-align: center;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        #lightbox-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+            margin: 0;
+        }
+
+        #lightbox-subtitle {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .lightbox-tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 5px;
+            max-height: 120px;
+            overflow-y: auto;
+            padding: 5px;
+        }
+
+        .lightbox-tag-pill {
+            font-size: 0.72rem;
+            background: rgba(212, 175, 55, 0.08);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            color: #e2e8f0;
+            padding: 4px 10px;
+            border-radius: 12px;
+            transition: all 0.2s ease;
+        }
+
+        .lightbox-tag-pill:hover {
+            border-color: var(--accent-gold);
+            color: var(--accent-gold);
+            background: rgba(212, 175, 55, 0.18);
         }
 
         /* Footer */
@@ -270,7 +410,7 @@
                 <div class="subtitle">Interactive Character Catalog & Showcase</div>
             </div>
             <div class="search-controls">
-                <input type="text" id="search-input" class="search-input" placeholder="Search by model ID..." oninput="applyFilters()">
+                <input type="text" id="search-input" class="search-input" placeholder="Search by model ID or AI tag..." oninput="applyFilters()">
             </div>
         </div>
     </header>
@@ -279,6 +419,7 @@
         <div class="stats-content">
             <div class="stat-item">Models: <span class="stat-val" id="stat-models">307</span></div>
             <div class="stat-item">Collections: <span class="stat-val">5</span></div>
+            <div class="stat-item">AI Tags Cached: <span class="stat-val" id="stat-tags">307</span></div>
             <div class="stat-item">Engine: <span class="stat-val">Cubism 3/4 SDK</span></div>
         </div>
     </div>
@@ -296,22 +437,45 @@
         <div id="character-grid"></div>
     </main>
 
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox-modal">
+        <div class="lightbox-content-container">
+            <span class="lightbox-close" onclick="closeModal()">&times;</span>
+            <div class="lightbox-img-wrapper">
+                <img id="lightbox-img" class="lightbox-img" src="" alt="Preview">
+            </div>
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title">Model Name</h3>
+                <div id="lightbox-subtitle"></div>
+                <div class="lightbox-tags-container" id="lightbox-tags"></div>
+            </div>
+        </div>
+    </div>
+
     <footer>
         Nizima Live2D Archive &bull; Catalogs 307 Live2D Cubism Models &bull; Built with 🌸 Antigravity
     </footer>
 
     <script>
         let allCharacters = [];
+        let tagsCache = {};
         let activeCollection = 'All';
 
         async function initCatalog() {
             try {
-                const res = await fetch('character_list.json');
-                allCharacters = await res.json();
+                const [charRes, tagsRes] = await Promise.all([
+                    fetch('character_list.json'),
+                    fetch('tags_cache.json')
+                ]);
+                allCharacters = await charRes.json();
+                tagsCache = await tagsRes.json();
+
                 document.getElementById('stat-models').innerText = allCharacters.length;
+                document.getElementById('stat-tags').innerText = Object.keys(tagsCache).length;
+
                 renderGrid(allCharacters);
             } catch (e) {
-                console.error('Failed to load character list:', e);
+                console.error('Failed to load catalog files:', e);
             }
         }
 
@@ -328,10 +492,16 @@
         }
 
         function applyFilters() {
-            const search = document.getElementById('search-input').value.toLowerCase();
+            const query = document.getElementById('search-input').value.toLowerCase().trim();
             const filtered = allCharacters.filter(c => {
                 const matchesCol = activeCollection === 'All' || c.collection === activeCollection;
-                const matchesSearch = !search || c.id.toLowerCase().includes(search) || c.name.toLowerCase().includes(search);
+                
+                const tags = tagsCache[c.id] || [];
+                const matchesSearch = !query || 
+                    c.id.toLowerCase().includes(query) || 
+                    c.name.toLowerCase().includes(query) ||
+                    tags.some(t => t.toLowerCase().includes(query));
+
                 return matchesCol && matchesSearch;
             });
             renderGrid(filtered);
@@ -344,22 +514,75 @@
                 return;
             }
 
-            grid.innerHTML = list.map(c => `
-                <div class="card" onclick="alert('Viewing model: ${c.id}')">
-                    <div class="card-thumb">
-                        <div style="font-size: 3rem; color: var(--accent-gold); opacity: 0.3;">🌸</div>
-                    </div>
-                    <div class="card-body">
-                        <div class="badge">${c.collection}</div>
-                        <div class="card-title">${c.name}</div>
-                        <div class="card-meta">
-                            <span>Textures: ${c.texturesCount}</span>
-                            <span>Motions: ${c.motionCount}</span>
+            grid.innerHTML = list.map(c => {
+                const thumbPath = `thumbnails/${c.id}.png`;
+                const fallbackSvg = `data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24" fill="none" stroke="%23d4af37" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>`;
+
+                return `
+                    <div class="card" onclick="openModal('${c.id}')">
+                        <div class="card-thumb">
+                            <img src="${thumbPath}" alt="${c.name}" loading="lazy" onerror="this.onerror=null; this.src='${fallbackSvg}';">
+                        </div>
+                        <div class="card-body">
+                            <div class="badge">${c.collection}</div>
+                            <div class="card-title">${c.name}</div>
+                            <div class="card-meta">
+                                <span>Textures: ${c.texturesCount}</span>
+                                <span>Motions: ${c.motionCount}</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            `).join('');
+                `;
+            }).join('');
         }
+
+        function openModal(id) {
+            const char = allCharacters.find(c => c.id === id);
+            if (!char) return;
+
+            const modal = document.getElementById('lightbox-modal');
+            const img = document.getElementById('lightbox-img');
+            const title = document.getElementById('lightbox-title');
+            const subtitle = document.getElementById('lightbox-subtitle');
+            const tagsContainer = document.getElementById('lightbox-tags');
+
+            img.src = `thumbnails/${char.id}.png`;
+            title.innerText = char.name;
+
+            subtitle.innerHTML = `
+                <span><strong>Collection:</strong> ${char.collection}</span>
+                <span><strong>Textures:</strong> ${char.texturesCount}</span>
+                <span><strong>Motions:</strong> ${char.motionCount}</span>
+                <span><strong>SDK:</strong> Cubism ${char.version}</span>
+            `;
+
+            const tags = tagsCache[char.id] || [];
+            if (tags.length > 0) {
+                tagsContainer.innerHTML = tags.map(t => `<span class="lightbox-tag-pill">${t}</span>`).join('');
+            } else {
+                tagsContainer.innerHTML = `<span style="color: var(--text-muted); font-size: 0.8rem;">No tags available</span>`;
+            }
+
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('lightbox-modal');
+            if (event.target === modal) {
+                closeModal();
+            }
+
+            document.onkeydown = function(e) {
+                if (e.key === 'Escape') closeModal();
+            };
+        };
 
         initCatalog();
     </script>
