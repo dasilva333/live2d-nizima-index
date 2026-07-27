@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nizima Live2D Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #030708;
+            --accent-gold: #d4af37;
+            --accent-pink: #ff6b9d;
+            --accent-teal: #143537;
+            --card-bg: rgba(255, 255, 255, 0.02);
+            --glass-border: rgba(212, 175, 55, 0.15);
+            --text-muted: rgba(255, 255, 255, 0.6);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(20, 53, 55, 0.35) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.08) 0%, transparent 40%);
+            color: #fff;
+            font-family: 'Outfit', sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            padding: 30px 40px;
+            border-bottom: 1px solid var(--glass-border);
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(15px);
+            z-index: 100;
+            position: sticky;
+            top: 0;
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo-section {
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            letter-spacing: 0.05em;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+        }
+
+        .subtitle {
+            font-weight: 300;
+            letter-spacing: 0.3em;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .search-controls {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .search-input {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.9rem;
+            outline: none;
+            width: 260px;
+            transition: all 0.3s ease;
+        }
+
+        .search-input:focus {
+            border-color: var(--accent-gold);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+        }
+
+        /* Stats bar */
+        .stats-bar {
+            background: rgba(0, 0, 0, 0.3);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+            padding: 12px 40px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .stats-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .stat-val {
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        /* Filter Pills */
+        .filter-section {
+            max-width: 1400px;
+            width: 100%;
+            margin: 25px auto 0;
+            padding: 0 40px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .filter-pill {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-muted);
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-pill.active, .filter-pill:hover {
+            background: rgba(212, 175, 55, 0.15);
+            border-color: var(--accent-gold);
+            color: var(--accent-gold);
+        }
+
+        /* Layout Main Containers */
+        main {
+            flex: 1;
+            max-width: 1400px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 30px 40px 60px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Character Grid */
+        #character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-gold);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px rgba(212, 175, 55, 0.15);
+        }
+
+        .card-thumb {
+            width: 100%;
+            height: 280px;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-thumb img {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover .card-thumb img {
+            transform: scale(1.05);
+        }
+
+        .card-body {
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+
+        .card-title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .card-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .badge {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--accent-gold);
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            align-self: flex-start;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--glass-border);
+            padding: 30px 40px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            background: rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo-section" onclick="resetFilters()">
+                <h1>Nizima Live2D Archive</h1>
+                <div class="subtitle">Interactive Character Catalog & Showcase</div>
+            </div>
+            <div class="search-controls">
+                <input type="text" id="search-input" class="search-input" placeholder="Search by model ID..." oninput="applyFilters()">
+            </div>
+        </div>
+    </header>
+
+    <div class="stats-bar">
+        <div class="stats-content">
+            <div class="stat-item">Models: <span class="stat-val" id="stat-models">307</span></div>
+            <div class="stat-item">Collections: <span class="stat-val">5</span></div>
+            <div class="stat-item">Engine: <span class="stat-val">Cubism 3/4 SDK</span></div>
+        </div>
+    </div>
+
+    <div class="filter-section" id="filter-pills">
+        <button class="filter-pill active" onclick="setCollection('All', this)">All (307)</button>
+        <button class="filter-pill" onclick="setCollection('Shinobu Collection', this)">Shinobu (201)</button>
+        <button class="filter-pill" onclick="setCollection('Richard Collection', this)">Richard (86)</button>
+        <button class="filter-pill" onclick="setCollection('Initial Batch', this)">Initial Batch (11)</button>
+        <button class="filter-pill" onclick="setCollection('Kyo Collection', this)">Kyo (7)</button>
+        <button class="filter-pill" onclick="setCollection('Nana Collection', this)">Nana (2)</button>
+    </div>
+
+    <main>
+        <div id="character-grid"></div>
+    </main>
+
+    <footer>
+        Nizima Live2D Archive &bull; Catalogs 307 Live2D Cubism Models &bull; Built with 🌸 Antigravity
+    </footer>
+
+    <script>
+        let allCharacters = [];
+        let activeCollection = 'All';
+
+        async function initCatalog() {
+            try {
+                const res = await fetch('character_list.json');
+                allCharacters = await res.json();
+                document.getElementById('stat-models').innerText = allCharacters.length;
+                renderGrid(allCharacters);
+            } catch (e) {
+                console.error('Failed to load character list:', e);
+            }
+        }
+
+        function setCollection(colName, element) {
+            activeCollection = colName;
+            document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+            element.classList.add('active');
+            applyFilters();
+        }
+
+        function resetFilters() {
+            document.getElementById('search-input').value = '';
+            setCollection('All', document.querySelector('.filter-pill'));
+        }
+
+        function applyFilters() {
+            const search = document.getElementById('search-input').value.toLowerCase();
+            const filtered = allCharacters.filter(c => {
+                const matchesCol = activeCollection === 'All' || c.collection === activeCollection;
+                const matchesSearch = !search || c.id.toLowerCase().includes(search) || c.name.toLowerCase().includes(search);
+                return matchesCol && matchesSearch;
+            });
+            renderGrid(filtered);
+        }
+
+        function renderGrid(list) {
+            const grid = document.getElementById('character-grid');
+            if (list.length === 0) {
+                grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 60px; color: var(--text-muted);">No models match your query.</div>`;
+                return;
+            }
+
+            grid.innerHTML = list.map(c => `
+                <div class="card" onclick="alert('Viewing model: ${c.id}')">
+                    <div class="card-thumb">
+                        <div style="font-size: 3rem; color: var(--accent-gold); opacity: 0.3;">🌸</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="badge">${c.collection}</div>
+                        <div class="card-title">${c.name}</div>
+                        <div class="card-meta">
+                            <span>Textures: ${c.texturesCount}</span>
+                            <span>Motions: ${c.motionCount}</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        initCatalog();
+    </script>
+</body>
+</html>
