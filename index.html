@@ -507,6 +507,13 @@
             renderGrid(filtered);
         }
 
+        function handleThumbError(img) {
+            img.onerror = null;
+            if (img.parentElement) {
+                img.parentElement.innerHTML = '<div style="font-size: 3rem; color: var(--accent-gold); opacity: 0.35;">🌸</div>';
+            }
+        }
+
         function renderGrid(list) {
             const grid = document.getElementById('character-grid');
             if (list.length === 0) {
@@ -516,12 +523,11 @@
 
             grid.innerHTML = list.map(c => {
                 const thumbPath = `thumbnails/${c.id}.png`;
-                const fallbackSvg = `data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24" fill="none" stroke="%23d4af37" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>`;
 
                 return `
                     <div class="card" onclick="openModal('${c.id}')">
                         <div class="card-thumb">
-                            <img src="${thumbPath}" alt="${c.name}" loading="lazy" onerror="this.onerror=null; this.src='${fallbackSvg}';">
+                            <img src="${thumbPath}" alt="${c.name}" loading="lazy" onerror="handleThumbError(this)">
                         </div>
                         <div class="card-body">
                             <div class="badge">${c.collection}</div>
@@ -578,10 +584,10 @@
             if (event.target === modal) {
                 closeModal();
             }
+        };
 
-            document.onkeydown = function(e) {
-                if (e.key === 'Escape') closeModal();
-            };
+        document.onkeydown = function(e) {
+            if (e.key === 'Escape') closeModal();
         };
 
         initCatalog();
