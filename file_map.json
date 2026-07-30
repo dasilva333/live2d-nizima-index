@@ -1,2745 +1,2921 @@
 {
   "nizima_102672": {
-    "model3Path": "unpacked/nizima_102672/preview/flower sailor girl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "flower Sailor Girl.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_102672.zip",
+    "item_id": "102672",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_113073": {
-    "model3Path": "unpacked/nizima_113073/preview/sailor.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sailor.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_113073.zip",
+    "item_id": "113073",
+    "has_thumbnail": true,
+    "tag_count": 27
   },
   "nizima_113913": {
-    "model3Path": "unpacked/nizima_113913/model132.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "model132.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_113913.zip",
+    "item_id": "113913",
+    "has_thumbnail": true,
+    "tag_count": 27
   },
   "nizima_126371": {
-    "model3Path": "unpacked/nizima_126371/preview/neko_android.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "neko_android.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_126371.zip",
+    "item_id": "126371",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_133524": {
-    "model3Path": "unpacked/nizima_133524/preview/014.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "014.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_133524.zip",
+    "item_id": "133524",
+    "has_thumbnail": true,
+    "tag_count": 32
   },
   "nizima_134206": {
-    "model3Path": "unpacked/nizima_134206/kitune.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "kitune.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_134206.zip",
+    "item_id": "134206",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_140185": {
-    "model3Path": "unpacked/nizima_140185/model_1.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model_1.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_140185.zip",
+    "item_id": "140185",
+    "has_thumbnail": true,
+    "tag_count": 46
   },
   "nizima_143677": {
-    "model3Path": "unpacked/nizima_143677/Lily_Garden_002_4.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "Lily_Garden_002_4.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_143677.zip",
+    "item_id": "143677",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_143787": {
-    "model3Path": "unpacked/nizima_143787/preview/Neve.model3.json",
-    "textures": [
-      "Neve.2048/texture_00.png",
-      "Neve.2048/texture_01.png",
-      "Neve.2048/texture_02.png",
-      "Neve.2048/texture_03.png"
-    ],
-    "mocFile": "Neve.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_143787.zip",
+    "item_id": "143787",
+    "has_thumbnail": true,
+    "tag_count": 60
   },
   "nizima_47076": {
-    "model3Path": "unpacked/nizima_47076/CustomizeBikini.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "CustomizeBikini.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_47076.zip",
+    "item_id": "47076",
+    "has_thumbnail": true,
+    "tag_count": 21
   },
   "nizima_83499": {
-    "model3Path": "unpacked/nizima_83499/model27-2.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model27-2.moc3"
+    "collection": "initial_collection",
+    "zip": "nizima_83499.zip",
+    "item_id": "83499",
+    "has_thumbnail": true,
+    "tag_count": 28
   },
   "nizima_127357": {
-    "model3Path": "richard_collection/unpacked/nizima_127357/sample.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sample.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_127357.zip",
+    "item_id": "127357",
+    "has_thumbnail": true,
+    "tag_count": 80
   },
   "nizima_127559": {
-    "model3Path": "richard_collection/unpacked/nizima_127559/mingfeng.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "mingfeng.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_127559.zip",
+    "item_id": "127559",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_130584": {
-    "model3Path": "richard_collection/unpacked/nizima_130584/preview/hanaotomimisama.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "hanaotomimisama.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_130584.zip",
+    "item_id": "130584",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_133611": {
-    "model3Path": "richard_collection/unpacked/nizima_133611/lulu.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "lulu.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_133611.zip",
+    "item_id": "133611",
+    "has_thumbnail": true,
+    "tag_count": 41
   },
   "nizima_134422": {
-    "model3Path": "richard_collection/unpacked/nizima_134422/ろりにゃ　パーツ分けイラスト.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "ろりにゃ　パーツ分けイラスト.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_134422.zip",
+    "item_id": "134422",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_136352": {
-    "model3Path": "richard_collection/unpacked/nizima_136352/niruky2.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "niruky2.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_136352.zip",
+    "item_id": "136352",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_137467": {
-    "model3Path": "richard_collection/unpacked/nizima_137467/medama.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "medama.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_137467.zip",
+    "item_id": "137467",
+    "has_thumbnail": true,
+    "tag_count": 30
   },
   "nizima_137580": {
-    "model3Path": "richard_collection/unpacked/nizima_137580/kumaremasama.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "kumaremasama.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_137580.zip",
+    "item_id": "137580",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_138177": {
-    "model3Path": "richard_collection/unpacked/nizima_138177/siaru_001.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "siaru_001.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_138177.zip",
+    "item_id": "138177",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_139653": {
-    "model3Path": "richard_collection/unpacked/nizima_139653/aoinyamu.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "aoinyamu.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_139653.zip",
+    "item_id": "139653",
+    "has_thumbnail": true,
+    "tag_count": 58
   },
   "nizima_139683": {
-    "model3Path": "richard_collection/unpacked/nizima_139683/yamadasama.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "yamadasama.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_139683.zip",
+    "item_id": "139683",
+    "has_thumbnail": true,
+    "tag_count": 62
   },
   "nizima_141022": {
-    "model3Path": "richard_collection/unpacked/nizima_141022/縺ｿ繧�＠繧肴ｧ老繝｢繝�Ν.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "みやしろ様Vモデル.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_141022.zip",
+    "item_id": "141022",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_141023": {
-    "model3Path": "richard_collection/unpacked/nizima_141023/邏ｬ譏溘↑縺ｿ縺�譁ｰ陦｣陬�.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "紬星なみだ新衣装.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_141023.zip",
+    "item_id": "141023",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_141484": {
-    "model3Path": "richard_collection/unpacked/nizima_141484/preview/incocyan.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png",
-      "textures/texture_06.png",
-      "textures/texture_07.png"
-    ],
-    "mocFile": "incocyan.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_141484.zip",
+    "item_id": "141484",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_143048": {
-    "model3Path": "richard_collection/unpacked/nizima_143048/kiitigonayu.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "kiitigonayu.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143048.zip",
+    "item_id": "143048",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_143467": {
-    "model3Path": "richard_collection/unpacked/nizima_143467/preview/0102.model3.json",
-    "textures": [
-      "0102.2048/texture_00.png"
-    ],
-    "mocFile": "0102.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143467.zip",
+    "item_id": "143467",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_143489": {
-    "model3Path": "richard_collection/unpacked/nizima_143489/model/model.model3.json",
-    "textures": [
-      "model.8192/texture_00.png",
-      "model.8192/texture_01.png"
-    ],
-    "mocFile": "model.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143489.zip",
+    "item_id": "143489",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_143504": {
-    "model3Path": "richard_collection/unpacked/nizima_143504/umako_model.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "umako_model.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143504.zip",
+    "item_id": "143504",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_143634": {
-    "model3Path": "richard_collection/unpacked/nizima_143634/preview/na_su00.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "na_su00.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143634.zip",
+    "item_id": "143634",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_143647": {
-    "model3Path": "richard_collection/unpacked/nizima_143647/preview/Live2D_aidol.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Live2D_aidol.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143647.zip",
+    "item_id": "143647",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_143655": {
-    "model3Path": "richard_collection/unpacked/nizima_143655/UsaGreenMagicgirl_v1.2.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "UsaGreenMagicgirl_v1.2.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143655.zip",
+    "item_id": "143655",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_143673": {
-    "model3Path": "richard_collection/unpacked/nizima_143673/SHUIYI.model3.json",
-    "textures": [
-      "SHUIYI.4096/texture_00.png",
-      "SHUIYI.4096/texture_01.png",
-      "SHUIYI.4096/texture_02.png",
-      "SHUIYI.4096/texture_03.png"
-    ],
-    "mocFile": "SHUIYI.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143673.zip",
+    "item_id": "143673",
+    "has_thumbnail": true,
+    "tag_count": 31
   },
   "nizima_143674": {
-    "model3Path": "richard_collection/unpacked/nizima_143674/preview/26c.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png"
-    ],
-    "mocFile": "26c.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143674.zip",
+    "item_id": "143674",
+    "has_thumbnail": true,
+    "tag_count": 30
   },
   "nizima_143699": {
-    "model3Path": "richard_collection/unpacked/nizima_143699/preview/usagi.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "usagi.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143699.zip",
+    "item_id": "143699",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_143701": {
-    "model3Path": "richard_collection/unpacked/nizima_143701/usaginokopure.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "usaginokopure.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143701.zip",
+    "item_id": "143701",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_143706": {
-    "model3Path": "richard_collection/unpacked/nizima_143706/preview/Koara_503.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "Koara_503.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143706.zip",
+    "item_id": "143706",
+    "has_thumbnail": true,
+    "tag_count": 22
   },
   "nizima_143737": {
-    "model3Path": "richard_collection/unpacked/nizima_143737/usagi_ningen.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "usagi_ningen.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143737.zip",
+    "item_id": "143737",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_143756": {
-    "model3Path": "richard_collection/unpacked/nizima_143756/RapeseedflowersGirl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "RapeseedflowersGirl.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143756.zip",
+    "item_id": "143756",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_143774": {
-    "model3Path": "richard_collection/unpacked/nizima_143774/pajyama.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "pajyama.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143774.zip",
+    "item_id": "143774",
+    "has_thumbnail": true,
+    "tag_count": 45
   },
   "nizima_143805": {
-    "model3Path": "richard_collection/unpacked/nizima_143805/GL2D_Adolescence.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "GL2D_Adolescence.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143805.zip",
+    "item_id": "143805",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_143812": {
-    "model3Path": "richard_collection/unpacked/nizima_143812/preview/kuma maid.model3.json",
-    "textures": [
-      "kuma maid.4096/texture_00.png",
-      "kuma maid.4096/texture_01.png",
-      "kuma maid.4096/texture_02.png",
-      "kuma maid.4096/texture_03.png",
-      "kuma maid.4096/texture_04.png",
-      "kuma maid.4096/texture_05.png"
-    ],
-    "mocFile": "kuma maid.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143812.zip",
+    "item_id": "143812",
+    "has_thumbnail": true,
+    "tag_count": 20
   },
   "nizima_143818": {
-    "model3Path": "richard_collection/unpacked/nizima_143818/previewora/Orange.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Orange.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143818.zip",
+    "item_id": "143818",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_143822": {
-    "model3Path": "richard_collection/unpacked/nizima_143822/preview/Punk _girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Punk _girl.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143822.zip",
+    "item_id": "143822",
+    "has_thumbnail": true,
+    "tag_count": 24
   },
   "nizima_143841": {
-    "model3Path": "richard_collection/unpacked/nizima_143841/preview/igyotyan.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png",
-      "textures/texture_06.png",
-      "textures/texture_07.png",
-      "textures/texture_08.png",
-      "textures/texture_09.png",
-      "textures/texture_10.png",
-      "textures/texture_11.png",
-      "textures/texture_12.png"
-    ],
-    "mocFile": "igyotyan.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143841.zip",
+    "item_id": "143841",
+    "has_thumbnail": true,
+    "tag_count": 28
   },
   "nizima_143855": {
-    "model3Path": "richard_collection/unpacked/nizima_143855/preview/preview/angelsistergirl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "angelsistergirl.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143855.zip",
+    "item_id": "143855",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_143859": {
-    "model3Path": "richard_collection/unpacked/nizima_143859/No.8.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "No.8.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143859.zip",
+    "item_id": "143859",
+    "has_thumbnail": true,
+    "tag_count": 53
   },
   "nizima_143873": {
-    "model3Path": "richard_collection/unpacked/nizima_143873/preview/笳�uv_little4.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "◆Wuv_little4.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143873.zip",
+    "item_id": "143873",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_143894": {
-    "model3Path": "richard_collection/unpacked/nizima_143894/preview/koakuma.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "koakuma.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143894.zip",
+    "item_id": "143894",
+    "has_thumbnail": true,
+    "tag_count": 57
   },
   "nizima_143915": {
-    "model3Path": "richard_collection/unpacked/nizima_143915/export/Ice_pop.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Ice_pop.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143915.zip",
+    "item_id": "143915",
+    "has_thumbnail": true,
+    "tag_count": 41
   },
   "nizima_143962": {
-    "model3Path": "richard_collection/unpacked/nizima_143962/usamimi.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "usamimi.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143962.zip",
+    "item_id": "143962",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_143988": {
-    "model3Path": "richard_collection/unpacked/nizima_143988/preview/bibirina yuurei.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "bibirina yuurei.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143988.zip",
+    "item_id": "143988",
+    "has_thumbnail": true,
+    "tag_count": 16
   },
   "nizima_143989": {
-    "model3Path": "richard_collection/unpacked/nizima_143989/preview/suko girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "suko girl.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_143989.zip",
+    "item_id": "143989",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_144018": {
-    "model3Path": "richard_collection/unpacked/nizima_144018/onesan-pink.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "onesan-pink.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144018.zip",
+    "item_id": "144018",
+    "has_thumbnail": true,
+    "tag_count": 22
   },
   "nizima_144026": {
-    "model3Path": "richard_collection/unpacked/nizima_144026/onesan-purple.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "onesan-purple.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144026.zip",
+    "item_id": "144026",
+    "has_thumbnail": true,
+    "tag_count": 20
   },
   "nizima_144040": {
-    "model3Path": "richard_collection/unpacked/nizima_144040/preview/ohana.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "ohana.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144040.zip",
+    "item_id": "144040",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_144044": {
-    "model3Path": "richard_collection/unpacked/nizima_144044/jerseymaid_ver1.0.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "jerseymaid_ver1.0.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144044.zip",
+    "item_id": "144044",
+    "has_thumbnail": true,
+    "tag_count": 41
   },
   "nizima_144068": {
-    "model3Path": "richard_collection/unpacked/nizima_144068/preview/a58.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "a58.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144068.zip",
+    "item_id": "144068",
+    "has_thumbnail": true,
+    "tag_count": 25
   },
   "nizima_144071": {
-    "model3Path": "richard_collection/unpacked/nizima_144071/model.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144071.zip",
+    "item_id": "144071",
+    "has_thumbnail": true,
+    "tag_count": 63
   },
   "nizima_144080": {
-    "model3Path": "richard_collection/unpacked/nizima_144080/preview/Ytenshi_V_8000_p.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "Ytenshi_V_8000_p.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144080.zip",
+    "item_id": "144080",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_144081": {
-    "model3Path": "richard_collection/unpacked/nizima_144081/preview/1_2.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "1_2.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144081.zip",
+    "item_id": "144081",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_144089": {
-    "model3Path": "richard_collection/unpacked/nizima_144089/circus.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "circus.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144089.zip",
+    "item_id": "144089",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_144113": {
-    "model3Path": "richard_collection/unpacked/nizima_144113/SleepyPolarBear.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "SleepyPolarBear.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144113.zip",
+    "item_id": "144113",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_144125": {
-    "model3Path": "richard_collection/unpacked/nizima_144125/necromancer.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "necromancer.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144125.zip",
+    "item_id": "144125",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_144138": {
-    "model3Path": "richard_collection/unpacked/nizima_144138/26_0707_el_aoboshi.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "26_0707_el_aoboshi.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144138.zip",
+    "item_id": "144138",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_144150": {
-    "model3Path": "richard_collection/unpacked/nizima_144150/preview/okashi_magicalgirl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "okashi_magicalgirl.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144150.zip",
+    "item_id": "144150",
+    "has_thumbnail": true,
+    "tag_count": 55
   },
   "nizima_144151": {
-    "model3Path": "richard_collection/unpacked/nizima_144151/Akuma.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Akuma.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144151.zip",
+    "item_id": "144151",
+    "has_thumbnail": true,
+    "tag_count": 31
   },
   "nizima_144160": {
-    "model3Path": "richard_collection/unpacked/nizima_144160/preview/SD_NekomimiGirl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "SD_NekomimiGirl.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144160.zip",
+    "item_id": "144160",
+    "has_thumbnail": true,
+    "tag_count": 55
   },
   "nizima_144165": {
-    "model3Path": "richard_collection/unpacked/nizima_144165/preview/sakuramoti.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sakuramoti.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144165.zip",
+    "item_id": "144165",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_144178": {
-    "model3Path": "richard_collection/unpacked/nizima_144178/usamimionnnanoko.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "usamimionnnanoko.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144178.zip",
+    "item_id": "144178",
+    "has_thumbnail": true,
+    "tag_count": 46
   },
   "nizima_144179": {
-    "model3Path": "richard_collection/unpacked/nizima_144179/preview/17.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "17.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144179.zip",
+    "item_id": "144179",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_144189": {
-    "model3Path": "richard_collection/unpacked/nizima_144189/preview/se-ra-neko.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "se-ra-neko.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144189.zip",
+    "item_id": "144189",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_144200": {
-    "model3Path": "richard_collection/unpacked/nizima_144200/preview/watarityoalice.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "watarityoalice.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144200.zip",
+    "item_id": "144200",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_144204": {
-    "model3Path": "richard_collection/unpacked/nizima_144204/preview/sumire-chan.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "sumire-chan.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144204.zip",
+    "item_id": "144204",
+    "has_thumbnail": true,
+    "tag_count": 34
   },
   "nizima_144211": {
-    "model3Path": "richard_collection/unpacked/nizima_144211/kiiro.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "kiiro.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144211.zip",
+    "item_id": "144211",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_144218": {
-    "model3Path": "richard_collection/unpacked/nizima_144218/Rabbit_b.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Rabbit_b.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144218.zip",
+    "item_id": "144218",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_144219": {
-    "model3Path": "richard_collection/unpacked/nizima_144219/suzume-model.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "suzume-model.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144219.zip",
+    "item_id": "144219",
+    "has_thumbnail": true,
+    "tag_count": 28
   },
   "nizima_144220": {
-    "model3Path": "richard_collection/unpacked/nizima_144220/preview/Chinamade.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Chinamade.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144220.zip",
+    "item_id": "144220",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_144234": {
-    "model3Path": "richard_collection/unpacked/nizima_144234/ClassicalGirl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "ClassicalGirl.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144234.zip",
+    "item_id": "144234",
+    "has_thumbnail": true,
+    "tag_count": 33
   },
   "nizima_144241": {
-    "model3Path": "richard_collection/unpacked/nizima_144241/preview/remonmarin.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "remonmarin.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144241.zip",
+    "item_id": "144241",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_144247": {
-    "model3Path": "richard_collection/unpacked/nizima_144247/ohana-wanpi.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "ohana-wanpi.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144247.zip",
+    "item_id": "144247",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_144258": {
-    "model3Path": "richard_collection/unpacked/nizima_144258/1.02candy cat.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "1.02candy cat.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144258.zip",
+    "item_id": "144258",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_144298": {
-    "model3Path": "richard_collection/unpacked/nizima_144298/Usagi-Model.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Usagi-Model.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144298.zip",
+    "item_id": "144298",
+    "has_thumbnail": true,
+    "tag_count": 26
   },
   "nizima_144305": {
-    "model3Path": "richard_collection/unpacked/nizima_144305/preview/alice girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "alice girl.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144305.zip",
+    "item_id": "144305",
+    "has_thumbnail": true,
+    "tag_count": 58
   },
   "nizima_144308": {
-    "model3Path": "richard_collection/unpacked/nizima_144308/preview/usachan.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "usachan.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144308.zip",
+    "item_id": "144308",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_144309": {
-    "model3Path": "richard_collection/unpacked/nizima_144309/preview/model.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144309.zip",
+    "item_id": "144309",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_144327": {
-    "model3Path": "richard_collection/unpacked/nizima_144327/preview/Nochro_00.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "Nochro_00.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144327.zip",
+    "item_id": "144327",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_144372": {
-    "model3Path": "richard_collection/unpacked/nizima_144372/preview/plumchan.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "plumchan.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144372.zip",
+    "item_id": "144372",
+    "has_thumbnail": true,
+    "tag_count": 31
   },
   "nizima_144380": {
-    "model3Path": "richard_collection/unpacked/nizima_144380/white.model3.json",
-    "textures": [
-      "white.4096/texture_00.png",
-      "white.4096/texture_01.png"
-    ],
-    "mocFile": "white.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144380.zip",
+    "item_id": "144380",
+    "has_thumbnail": true,
+    "tag_count": 25
   },
   "nizima_144382": {
-    "model3Path": "richard_collection/unpacked/nizima_144382/preview/umi korede.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "umi korede.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144382.zip",
+    "item_id": "144382",
+    "has_thumbnail": true,
+    "tag_count": 33
   },
   "nizima_144391": {
-    "model3Path": "richard_collection/unpacked/nizima_144391/V9/V9.model3.json",
-    "textures": [
-      "V9.4096/texture_00.png",
-      "V9.4096/texture_01.png",
-      "V9.4096/texture_02.png"
-    ],
-    "mocFile": "V9.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144391.zip",
+    "item_id": "144391",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_144395": {
-    "model3Path": "richard_collection/unpacked/nizima_144395/koakumatensi_preview.model3.json",
-    "textures": [
-      "koakumatensi_preview.2048/texture_00.png"
-    ],
-    "mocFile": "koakumatensi_preview.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144395.zip",
+    "item_id": "144395",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_144414": {
-    "model3Path": "richard_collection/unpacked/nizima_144414/Alicepre/Alice.model3.json",
-    "textures": [
-      "Alice.2048/texture_00.png",
-      "Alice.2048/texture_01.png"
-    ],
-    "mocFile": "Alice.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144414.zip",
+    "item_id": "144414",
+    "has_thumbnail": true,
+    "tag_count": 45
   },
   "nizima_144421": {
-    "model3Path": "richard_collection/unpacked/nizima_144421/hanatenshi.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "hanatenshi.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144421.zip",
+    "item_id": "144421",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_144424": {
-    "model3Path": "richard_collection/unpacked/nizima_144424/GinpatuKemomimi.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png"
-    ],
-    "mocFile": "GinpatuKemomimi.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144424.zip",
+    "item_id": "144424",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_144451": {
-    "model3Path": "richard_collection/unpacked/nizima_144451/clasical00701.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "clasical00701.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144451.zip",
+    "item_id": "144451",
+    "has_thumbnail": true,
+    "tag_count": 31
   },
   "nizima_144577": {
-    "model3Path": "richard_collection/unpacked/nizima_144577/Nizima_Minami_1_4.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Nizima_Minami_1_4.moc3"
+    "collection": "richard_collection",
+    "zip": "nizima_144577.zip",
+    "item_id": "144577",
+    "has_thumbnail": true,
+    "tag_count": 40
   },
   "nizima_110616": {
-    "model3Path": "kyo_collection/unpacked/nizima_110616/YU-000Z様/yu-000z.model3.json",
-    "textures": [
-      "YU-000Z.2048/texture_00.png",
-      "YU-000Z.2048/texture_01.png",
-      "YU-000Z.2048/texture_02.png"
-    ],
-    "mocFile": "YU-000Z.moc3"
+    "collection": "kyo_collection",
+    "zip": "nizima_110616.zip",
+    "item_id": "110616",
+    "has_thumbnail": true,
+    "tag_count": 11
   },
   "nizima_121419": {
-    "model3Path": "kyo_collection/unpacked/nizima_121419/パンクガールラフ.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "パンクガールラフ.moc3"
+    "collection": "kyo_collection",
+    "zip": "nizima_121419.zip",
+    "item_id": "121419",
+    "has_thumbnail": true,
+    "tag_count": 36
   },
   "nizima_130275": {
-    "model3Path": "kyo_collection/unpacked/nizima_130275/halloweencat_t5.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "halloweencat_t5.moc3"
+    "collection": "kyo_collection",
+    "zip": "nizima_130275.zip",
+    "item_id": "130275",
+    "has_thumbnail": true,
+    "tag_count": 19
   },
   "nizima_137649": {
-    "model3Path": "kyo_collection/unpacked/nizima_137649/sayoko_model.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sayoko_model.moc3"
+    "collection": "kyo_collection",
+    "zip": "nizima_137649.zip",
+    "item_id": "137649",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_141156": {
-    "model3Path": "kyo_collection/unpacked/nizima_141156/Kuchiru Fran Zombina.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Kuchiru Fran Zombina.moc3"
+    "collection": "kyo_collection",
+    "zip": "nizima_141156.zip",
+    "item_id": "141156",
+    "has_thumbnail": true,
+    "tag_count": 37
   },
   "nizima_142445": {
-    "model3Path": "kyo_collection/unpacked/nizima_142445/preview/remora.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "remora.moc3"
+    "collection": "kyo_collection",
+    "zip": "nizima_142445.zip",
+    "item_id": "142445",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_144232": {
-    "model3Path": "kyo_collection/unpacked/nizima_144232/Lin.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Lin.moc3"
+    "collection": "kyo_collection",
+    "zip": "nizima_144232.zip",
+    "item_id": "144232",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_102714": {
-    "model3Path": "shinobu_collection/unpacked/nizima_102714/model01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_102714.zip",
+    "item_id": "102714",
+    "has_thumbnail": true,
+    "tag_count": 54
   },
   "nizima_103632": {
-    "model3Path": "shinobu_collection/unpacked/nizima_103632/Classical Doll.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png",
-      "textures/texture_06.png",
-      "textures/texture_07.png",
-      "textures/texture_08.png",
-      "textures/texture_09.png",
-      "textures/texture_10.png",
-      "textures/texture_11.png",
-      "textures/texture_12.png",
-      "textures/texture_13.png",
-      "textures/texture_14.png"
-    ],
-    "mocFile": "Classical Doll.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_103632.zip",
+    "item_id": "103632",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_103809": {
-    "model3Path": "shinobu_collection/unpacked/nizima_103809/preview/20240321chick.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "20240321chick.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_103809.zip",
+    "item_id": "103809",
+    "has_thumbnail": true,
+    "tag_count": 41
   },
   "nizima_108177": {
-    "model3Path": "shinobu_collection/unpacked/nizima_108177/preview/SAYO.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "SAYO.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_108177.zip",
+    "item_id": "108177",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_108282": {
-    "model3Path": "shinobu_collection/unpacked/nizima_108282/preview/Beslabo-Rabbit01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Beslabo-Rabbit01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_108282.zip",
+    "item_id": "108282",
+    "has_thumbnail": true,
+    "tag_count": 40
   },
   "nizima_109428": {
-    "model3Path": "shinobu_collection/unpacked/nizima_109428/model02.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "model02.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_109428.zip",
+    "item_id": "109428",
+    "has_thumbnail": true,
+    "tag_count": 31
   },
   "nizima_110409": {
-    "model3Path": "shinobu_collection/unpacked/nizima_110409/zmaidvts.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "zmaidvts.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_110409.zip",
+    "item_id": "110409",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_111072": {
-    "model3Path": "shinobu_collection/unpacked/nizima_111072/tenshiakuma.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png"
-    ],
-    "mocFile": "tenshiakuma.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_111072.zip",
+    "item_id": "111072",
+    "has_thumbnail": true,
+    "tag_count": 30
   },
   "nizima_113730": {
-    "model3Path": "shinobu_collection/unpacked/nizima_113730/preview/model03.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model03.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_113730.zip",
+    "item_id": "113730",
+    "has_thumbnail": true,
+    "tag_count": 45
   },
   "nizima_114834": {
-    "model3Path": "shinobu_collection/unpacked/nizima_114834/preview/PINK/PINK.model3.json",
-    "textures": [
-      "PINK.2048/texture_00.png",
-      "PINK.2048/texture_01.png",
-      "PINK.2048/texture_02.png",
-      "PINK.2048/texture_03.png"
-    ],
-    "mocFile": "PINK.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_114834.zip",
+    "item_id": "114834",
+    "has_thumbnail": true,
+    "tag_count": 58
   },
   "nizima_116487": {
-    "model3Path": "shinobu_collection/unpacked/nizima_116487/MAID1/MAID1.model3.json",
-    "textures": [
-      "MAID1.2048/texture_00.png",
-      "MAID1.2048/texture_01.png",
-      "MAID1.2048/texture_02.png",
-      "MAID1.2048/texture_03.png"
-    ],
-    "mocFile": "MAID1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_116487.zip",
+    "item_id": "116487",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_117369": {
-    "model3Path": "shinobu_collection/unpacked/nizima_117369/MAO/MAO.model3.json",
-    "textures": [
-      "MAO.2048/texture_00.png",
-      "MAO.2048/texture_01.png",
-      "MAO.2048/texture_02.png",
-      "MAO.2048/texture_03.png",
-      "MAO.2048/texture_04.png"
-    ],
-    "mocFile": "MAO.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_117369.zip",
+    "item_id": "117369",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_117609": {
-    "model3Path": "shinobu_collection/unpacked/nizima_117609/model04.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "model04.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_117609.zip",
+    "item_id": "117609",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_123703": {
-    "model3Path": "shinobu_collection/unpacked/nizima_123703/guitar_girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "guitar_girl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_123703.zip",
+    "item_id": "123703",
+    "has_thumbnail": true,
+    "tag_count": 36
   },
   "nizima_123946": {
-    "model3Path": "shinobu_collection/unpacked/nizima_123946/preview/SUZU.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "SUZU.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_123946.zip",
+    "item_id": "123946",
+    "has_thumbnail": true,
+    "tag_count": 58
   },
   "nizima_123984": {
-    "model3Path": "shinobu_collection/unpacked/nizima_123984/model05_prv.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model05_prv.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_123984.zip",
+    "item_id": "123984",
+    "has_thumbnail": true,
+    "tag_count": 37
   },
   "nizima_124698": {
-    "model3Path": "shinobu_collection/unpacked/nizima_124698/bat chen.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "bat chen.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_124698.zip",
+    "item_id": "124698",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_124781": {
-    "model3Path": "shinobu_collection/unpacked/nizima_124781/preview/customgirl_maid.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png"
-    ],
-    "mocFile": "Customgirl_maid.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_124781.zip",
+    "item_id": "124781",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_125071": {
-    "model3Path": "shinobu_collection/unpacked/nizima_125071/hamu chen.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "hamu chen.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_125071.zip",
+    "item_id": "125071",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_125205": {
-    "model3Path": "shinobu_collection/unpacked/nizima_125205/MAOER/MAOER.model3.json",
-    "textures": [
-      "MAOER.2048/texture_00.png",
-      "MAOER.2048/texture_01.png",
-      "MAOER.2048/texture_02.png",
-      "MAOER.2048/texture_03.png",
-      "MAOER.2048/texture_04.png"
-    ],
-    "mocFile": "MAOER.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_125205.zip",
+    "item_id": "125205",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_125293": {
-    "model3Path": "shinobu_collection/unpacked/nizima_125293/hushi/hushi .model3.json",
-    "textures": [
-      "hushi .2048/texture_00.png",
-      "hushi .2048/texture_01.png",
-      "hushi .2048/texture_02.png"
-    ],
-    "mocFile": "hushi .moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_125293.zip",
+    "item_id": "125293",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_125465": {
-    "model3Path": "shinobu_collection/unpacked/nizima_125465/preview/PixelArtGirl_modeldata/pixelartgirl.model3.json",
-    "textures": [
-      "PixelArtGirl.8192/texture_00.png"
-    ],
-    "mocFile": "PixelArtGirl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_125465.zip",
+    "item_id": "125465",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_126045": {
-    "model3Path": "shinobu_collection/unpacked/nizima_126045/preview/FoodieCat_a.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "FoodieCat_a.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_126045.zip",
+    "item_id": "126045",
+    "has_thumbnail": true,
+    "tag_count": 53
   },
   "nizima_126228": {
-    "model3Path": "shinobu_collection/unpacked/nizima_126228/SHUIYII/SHUIYII.model3.json",
-    "textures": [
-      "SHUIYII.2048/texture_00.png",
-      "SHUIYII.2048/texture_01.png",
-      "SHUIYII.2048/texture_02.png",
-      "SHUIYII.2048/texture_03.png",
-      "SHUIYII.2048/texture_04.png",
-      "SHUIYII.2048/texture_05.png"
-    ],
-    "mocFile": "SHUIYII.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_126228.zip",
+    "item_id": "126228",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_126387": {
-    "model3Path": "shinobu_collection/unpacked/nizima_126387/sheep_original_0114.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sheep_original_0114.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_126387.zip",
+    "item_id": "126387",
+    "has_thumbnail": true,
+    "tag_count": 36
   },
   "nizima_126624": {
-    "model3Path": "shinobu_collection/unpacked/nizima_126624/Cat fox model/cat fox model.model3.json",
-    "textures": [
-      "Cat fox model.4096/texture_00.png",
-      "Cat fox model.4096/texture_01.png",
-      "Cat fox model.4096/texture_02.png",
-      "Cat fox model.4096/texture_03.png",
-      "Cat fox model.4096/texture_04.png",
-      "Cat fox model.4096/texture_05.png",
-      "Cat fox model.4096/texture_06.png"
-    ],
-    "mocFile": "Cat fox model.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_126624.zip",
+    "item_id": "126624",
+    "has_thumbnail": true,
+    "tag_count": 26
   },
   "nizima_127610": {
-    "model3Path": "shinobu_collection/unpacked/nizima_127610/model06.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model06.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_127610.zip",
+    "item_id": "127610",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_127612": {
-    "model3Path": "shinobu_collection/unpacked/nizima_127612/model_202502.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model_202502.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_127612.zip",
+    "item_id": "127612",
+    "has_thumbnail": true,
+    "tag_count": 54
   },
   "nizima_127845": {
-    "model3Path": "shinobu_collection/unpacked/nizima_127845/preview/女の子.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "女の子.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_127845.zip",
+    "item_id": "127845",
+    "has_thumbnail": true,
+    "tag_count": 33
   },
   "nizima_128263": {
-    "model3Path": "shinobu_collection/unpacked/nizima_128263/vampire1/vampire1.model3.json",
-    "textures": [
-      "vampire1.2048/texture_00.png",
-      "vampire1.2048/texture_01.png",
-      "vampire1.2048/texture_02.png",
-      "vampire1.2048/texture_03.png"
-    ],
-    "mocFile": "vampire1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_128263.zip",
+    "item_id": "128263",
+    "has_thumbnail": true,
+    "tag_count": 63
   },
   "nizima_128337": {
-    "model3Path": "shinobu_collection/unpacked/nizima_128337/PaletoneGirls03_YWTulip02.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "PaletoneGirls03_YWTulip02.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_128337.zip",
+    "item_id": "128337",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_128504": {
-    "model3Path": "shinobu_collection/unpacked/nizima_128504/sirokitsune.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sirokitsune.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_128504.zip",
+    "item_id": "128504",
+    "has_thumbnail": true,
+    "tag_count": 25
   },
   "nizima_130132": {
-    "model3Path": "shinobu_collection/unpacked/nizima_130132/preview/same.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "same.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_130132.zip",
+    "item_id": "130132",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_130873": {
-    "model3Path": "shinobu_collection/unpacked/nizima_130873/preview/china02.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "china02.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_130873.zip",
+    "item_id": "130873",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_130904": {
-    "model3Path": "shinobu_collection/unpacked/nizima_130904/model08.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model08.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_130904.zip",
+    "item_id": "130904",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_130907": {
-    "model3Path": "shinobu_collection/unpacked/nizima_130907/preview/ucyuu sirokuma.model3.json",
-    "textures": [
-      "ucyuu sirokuma.2048/texture_00.png",
-      "ucyuu sirokuma.2048/texture_01.png",
-      "ucyuu sirokuma.2048/texture_02.png",
-      "ucyuu sirokuma.2048/texture_03.png",
-      "ucyuu sirokuma.2048/texture_04.png",
-      "ucyuu sirokuma.2048/texture_05.png",
-      "ucyuu sirokuma.2048/texture_06.png",
-      "ucyuu sirokuma.2048/texture_07.png",
-      "ucyuu sirokuma.2048/texture_08.png",
-      "ucyuu sirokuma.2048/texture_09.png",
-      "ucyuu sirokuma.2048/texture_10.png",
-      "ucyuu sirokuma.2048/texture_11.png",
-      "ucyuu sirokuma.2048/texture_12.png"
-    ],
-    "mocFile": "ucyuu sirokuma.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_130907.zip",
+    "item_id": "130907",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_131090": {
-    "model3Path": "shinobu_collection/unpacked/nizima_131090/Cute Cat Nun.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png"
-    ],
-    "mocFile": "Cute Cat Nun.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_131090.zip",
+    "item_id": "131090",
+    "has_thumbnail": true,
+    "tag_count": 62
   },
   "nizima_131183": {
-    "model3Path": "shinobu_collection/unpacked/nizima_131183/blue/blue.model3.json",
-    "textures": [
-      "blue.2048/texture_00.png",
-      "blue.2048/texture_01.png",
-      "blue.2048/texture_02.png"
-    ],
-    "mocFile": "blue.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_131183.zip",
+    "item_id": "131183",
+    "has_thumbnail": true,
+    "tag_count": 63
   },
   "nizima_131732": {
-    "model3Path": "shinobu_collection/unpacked/nizima_131732/mendako.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png",
-      "textures/texture_06.png",
-      "textures/texture_07.png",
-      "textures/texture_08.png",
-      "textures/texture_09.png",
-      "textures/texture_10.png"
-    ],
-    "mocFile": "mendako.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_131732.zip",
+    "item_id": "131732",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_131909": {
-    "model3Path": "shinobu_collection/unpacked/nizima_131909/model09.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model09.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_131909.zip",
+    "item_id": "131909",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_132732": {
-    "model3Path": "shinobu_collection/unpacked/nizima_132732/preview/preview.model3.json",
-    "textures": [
-      "preview.2048/texture_00.png"
-    ],
-    "mocFile": "preview.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_132732.zip",
+    "item_id": "132732",
+    "has_thumbnail": true,
+    "tag_count": 36
   },
   "nizima_133437": {
-    "model3Path": "shinobu_collection/unpacked/nizima_133437/rabbit0.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png"
-    ],
-    "mocFile": "rabbit0.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_133437.zip",
+    "item_id": "133437",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_133589": {
-    "model3Path": "shinobu_collection/unpacked/nizima_133589/idol/idol.model3.json",
-    "textures": [
-      "idol.2048/texture_00.png",
-      "idol.2048/texture_01.png",
-      "idol.2048/texture_02.png",
-      "idol.2048/texture_03.png"
-    ],
-    "mocFile": "idol.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_133589.zip",
+    "item_id": "133589",
+    "has_thumbnail": true,
+    "tag_count": 53
   },
   "nizima_133764": {
-    "model3Path": "shinobu_collection/unpacked/nizima_133764/pajamacat/pajamacat.model3.json",
-    "textures": [
-      "pajamacat.2048/texture_00.png",
-      "pajamacat.2048/texture_01.png",
-      "pajamacat.2048/texture_02.png",
-      "pajamacat.2048/texture_03.png",
-      "pajamacat.2048/texture_04.png",
-      "pajamacat.2048/texture_05.png"
-    ],
-    "mocFile": "pajamacat.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_133764.zip",
+    "item_id": "133764",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_133848": {
-    "model3Path": "shinobu_collection/unpacked/nizima_133848/meido.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "meido.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_133848.zip",
+    "item_id": "133848",
+    "has_thumbnail": true,
+    "tag_count": 28
   },
   "nizima_134643": {
-    "model3Path": "shinobu_collection/unpacked/nizima_134643/JIRAIMAO/JIRAIMAO.model3.json",
-    "textures": [
-      "JIRAIMAO.2048/texture_00.png",
-      "JIRAIMAO.2048/texture_01.png",
-      "JIRAIMAO.2048/texture_02.png",
-      "JIRAIMAO.2048/texture_03.png",
-      "JIRAIMAO.2048/texture_04.png"
-    ],
-    "mocFile": "JIRAIMAO.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_134643.zip",
+    "item_id": "134643",
+    "has_thumbnail": true,
+    "tag_count": 62
   },
   "nizima_134793": {
-    "model3Path": "shinobu_collection/unpacked/nizima_134793/DEVIL/DEVIL.model3.json",
-    "textures": [
-      "DEVIL.2048/texture_00.png",
-      "DEVIL.2048/texture_01.png",
-      "DEVIL.2048/texture_02.png"
-    ],
-    "mocFile": "DEVIL.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_134793.zip",
+    "item_id": "134793",
+    "has_thumbnail": true,
+    "tag_count": 70
   },
   "nizima_134855": {
-    "model3Path": "shinobu_collection/unpacked/nizima_134855/xiunv/xiunv.model3.json",
-    "textures": [
-      "xiunv.2048/texture_00.png",
-      "xiunv.2048/texture_01.png",
-      "xiunv.2048/texture_02.png",
-      "xiunv.2048/texture_03.png"
-    ],
-    "mocFile": "xiunv.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_134855.zip",
+    "item_id": "134855",
+    "has_thumbnail": true,
+    "tag_count": 52
   },
   "nizima_134916": {
-    "model3Path": "shinobu_collection/unpacked/nizima_134916/preview/20250513.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png"
-    ],
-    "mocFile": "20250513.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_134916.zip",
+    "item_id": "134916",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_134959": {
-    "model3Path": "shinobu_collection/unpacked/nizima_134959/SDtikuwaZ.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png",
-      "textures/texture_06.png",
-      "textures/texture_07.png",
-      "textures/texture_08.png",
-      "textures/texture_09.png",
-      "textures/texture_10.png",
-      "textures/texture_11.png"
-    ],
-    "mocFile": "SDtikuwaZ.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_134959.zip",
+    "item_id": "134959",
+    "has_thumbnail": true,
+    "tag_count": 33
   },
   "nizima_134999": {
-    "model3Path": "shinobu_collection/unpacked/nizima_134999/COW/COW.model3.json",
-    "textures": [
-      "COW.2048/texture_00.png",
-      "COW.2048/texture_01.png",
-      "COW.2048/texture_02.png",
-      "COW.2048/texture_03.png"
-    ],
-    "mocFile": "COW.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_134999.zip",
+    "item_id": "134999",
+    "has_thumbnail": true,
+    "tag_count": 79
   },
   "nizima_135795": {
-    "model3Path": "shinobu_collection/unpacked/nizima_135795/pankgirl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "pankgirl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_135795.zip",
+    "item_id": "135795",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_135811": {
-    "model3Path": "shinobu_collection/unpacked/nizima_135811/RABBIT/RABBIT.model3.json",
-    "textures": [
-      "RABBIT.2048/texture_00.png",
-      "RABBIT.2048/texture_01.png",
-      "RABBIT.2048/texture_02.png",
-      "RABBIT.2048/texture_03.png",
-      "RABBIT.2048/texture_04.png"
-    ],
-    "mocFile": "RABBIT.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_135811.zip",
+    "item_id": "135811",
+    "has_thumbnail": true,
+    "tag_count": 46
   },
   "nizima_135831": {
-    "model3Path": "shinobu_collection/unpacked/nizima_135831/PINKCAT/PINKCAT.model3.json",
-    "textures": [
-      "PINKCAT.2048/texture_00.png",
-      "PINKCAT.2048/texture_01.png",
-      "PINKCAT.2048/texture_02.png",
-      "PINKCAT.2048/texture_03.png",
-      "PINKCAT.2048/texture_04.png",
-      "PINKCAT.2048/texture_05.png"
-    ],
-    "mocFile": "PINKCAT.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_135831.zip",
+    "item_id": "135831",
+    "has_thumbnail": true,
+    "tag_count": 64
   },
   "nizima_136177": {
-    "model3Path": "shinobu_collection/unpacked/nizima_136177/preview/nurse02.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "nurse02.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_136177.zip",
+    "item_id": "136177",
+    "has_thumbnail": true,
+    "tag_count": 45
   },
   "nizima_136197": {
-    "model3Path": "shinobu_collection/unpacked/nizima_136197/preview/20251010kemomimi.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "20251010kemomimi.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_136197.zip",
+    "item_id": "136197",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_136457": {
-    "model3Path": "shinobu_collection/unpacked/nizima_136457/preview/succubus_girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Succubus_Girl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_136457.zip",
+    "item_id": "136457",
+    "has_thumbnail": true,
+    "tag_count": 40
   },
   "nizima_136810": {
-    "model3Path": "shinobu_collection/unpacked/nizima_136810/JINENG/JINENG.model3.json",
-    "textures": [
-      "JINENG.2048/texture_00.png",
-      "JINENG.2048/texture_01.png",
-      "JINENG.2048/texture_02.png",
-      "JINENG.2048/texture_03.png",
-      "JINENG.2048/texture_04.png",
-      "JINENG.2048/texture_05.png",
-      "JINENG.2048/texture_06.png",
-      "JINENG.2048/texture_07.png"
-    ],
-    "mocFile": "JINENG.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_136810.zip",
+    "item_id": "136810",
+    "has_thumbnail": true,
+    "tag_count": 55
   },
   "nizima_136835": {
-    "model3Path": "shinobu_collection/unpacked/nizima_136835/11/11.model3.json",
-    "textures": [
-      "11.4096/texture_00.png",
-      "11.4096/texture_01.png"
-    ],
-    "mocFile": "11.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_136835.zip",
+    "item_id": "136835",
+    "has_thumbnail": true,
+    "tag_count": 64
   },
   "nizima_137014": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137014/tianshi mao/tianshi mao.model3.json",
-    "textures": [
-      "tianshi mao.2048/texture_00.png",
-      "tianshi mao.2048/texture_01.png",
-      "tianshi mao.2048/texture_02.png",
-      "tianshi mao.2048/texture_03.png",
-      "tianshi mao.2048/texture_04.png",
-      "tianshi mao.2048/texture_05.png",
-      "tianshi mao.2048/texture_06.png",
-      "tianshi mao.2048/texture_07.png",
-      "tianshi mao.2048/texture_08.png",
-      "tianshi mao.2048/texture_09.png",
-      "tianshi mao.2048/texture_10.png",
-      "tianshi mao.2048/texture_11.png",
-      "tianshi mao.2048/texture_12.png",
-      "tianshi mao.2048/texture_13.png",
-      "tianshi mao.2048/texture_14.png"
-    ],
-    "mocFile": "tianshi mao.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137014.zip",
+    "item_id": "137014",
+    "has_thumbnail": true,
+    "tag_count": 31
   },
   "nizima_137050": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137050/BAT MO.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "BAT MO.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137050.zip",
+    "item_id": "137050",
+    "has_thumbnail": true,
+    "tag_count": 80
   },
   "nizima_137254": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137254/preview/GOTHIC.model3.json",
-    "textures": [
-      "GOTHIC.2048/texture_00.png",
-      "GOTHIC.2048/texture_01.png",
-      "GOTHIC.2048/texture_02.png",
-      "GOTHIC.2048/texture_03.png",
-      "GOTHIC.2048/texture_04.png",
-      "GOTHIC.2048/texture_05.png",
-      "GOTHIC.2048/texture_06.png",
-      "GOTHIC.2048/texture_07.png",
-      "GOTHIC.2048/texture_08.png"
-    ],
-    "mocFile": "GOTHIC.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137254.zip",
+    "item_id": "137254",
+    "has_thumbnail": true,
+    "tag_count": 70
   },
   "nizima_137492": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137492/preview/magic.model3.json",
-    "textures": [
-      "magic.2048/texture_00.png",
-      "magic.2048/texture_01.png",
-      "magic.2048/texture_02.png",
-      "magic.2048/texture_03.png",
-      "magic.2048/texture_04.png",
-      "magic.2048/texture_05.png",
-      "magic.2048/texture_06.png",
-      "magic.2048/texture_07.png",
-      "magic.2048/texture_08.png"
-    ],
-    "mocFile": "magic.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137492.zip",
+    "item_id": "137492",
+    "has_thumbnail": true,
+    "tag_count": 53
   },
   "nizima_137524": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137524/MeroGoatGirl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "MeroGoatGirl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137524.zip",
+    "item_id": "137524",
+    "has_thumbnail": true,
+    "tag_count": 36
   },
   "nizima_137785": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137785/preview/girl002.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "girl002.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137785.zip",
+    "item_id": "137785",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_137787": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137787/preview/jmaid01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Jmaid01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137787.zip",
+    "item_id": "137787",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_137815": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137815/hushi tu/hushi tu.model3.json",
-    "textures": [
-      "hushi tu.2048/texture_00.png",
-      "hushi tu.2048/texture_01.png",
-      "hushi tu.2048/texture_02.png",
-      "hushi tu.2048/texture_03.png",
-      "hushi tu.2048/texture_04.png",
-      "hushi tu.2048/texture_05.png",
-      "hushi tu.2048/texture_06.png",
-      "hushi tu.2048/texture_07.png",
-      "hushi tu.2048/texture_08.png",
-      "hushi tu.2048/texture_09.png",
-      "hushi tu.2048/texture_10.png",
-      "hushi tu.2048/texture_11.png"
-    ],
-    "mocFile": "hushi tu.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137815.zip",
+    "item_id": "137815",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_137816": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137816/black cat/black cat.model3.json",
-    "textures": [
-      "black cat.2048/texture_00.png",
-      "black cat.2048/texture_01.png",
-      "black cat.2048/texture_02.png",
-      "black cat.2048/texture_03.png",
-      "black cat.2048/texture_04.png",
-      "black cat.2048/texture_05.png",
-      "black cat.2048/texture_06.png",
-      "black cat.2048/texture_07.png",
-      "black cat.2048/texture_08.png",
-      "black cat.2048/texture_09.png",
-      "black cat.2048/texture_10.png",
-      "black cat.2048/texture_11.png",
-      "black cat.2048/texture_12.png",
-      "black cat.2048/texture_13.png",
-      "black cat.2048/texture_14.png"
-    ],
-    "mocFile": "black cat.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137816.zip",
+    "item_id": "137816",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_137817": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137817/KUOERHU/KUOERHU.model3.json",
-    "textures": [
-      "KUOERHU.2048/texture_00.png",
-      "KUOERHU.2048/texture_01.png",
-      "KUOERHU.2048/texture_02.png",
-      "KUOERHU.2048/texture_03.png",
-      "KUOERHU.2048/texture_04.png",
-      "KUOERHU.2048/texture_05.png",
-      "KUOERHU.2048/texture_06.png",
-      "KUOERHU.2048/texture_07.png",
-      "KUOERHU.2048/texture_08.png",
-      "KUOERHU.2048/texture_09.png"
-    ],
-    "mocFile": "KUOERHU.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137817.zip",
+    "item_id": "137817",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_137913": {
-    "model3Path": "shinobu_collection/unpacked/nizima_137913/lifu huli/lifu huli.model3.json",
-    "textures": [
-      "lifu huli.2048/texture_00.png",
-      "lifu huli.2048/texture_01.png",
-      "lifu huli.2048/texture_02.png",
-      "lifu huli.2048/texture_03.png",
-      "lifu huli.2048/texture_04.png",
-      "lifu huli.2048/texture_05.png",
-      "lifu huli.2048/texture_06.png",
-      "lifu huli.2048/texture_07.png",
-      "lifu huli.2048/texture_08.png",
-      "lifu huli.2048/texture_09.png",
-      "lifu huli.2048/texture_10.png",
-      "lifu huli.2048/texture_11.png",
-      "lifu huli.2048/texture_12.png",
-      "lifu huli.2048/texture_13.png",
-      "lifu huli.2048/texture_14.png",
-      "lifu huli.2048/texture_15.png"
-    ],
-    "mocFile": "lifu huli.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_137913.zip",
+    "item_id": "137913",
+    "has_thumbnail": true,
+    "tag_count": 36
   },
   "nizima_138023": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138023/preview/ribbon01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "ribbon01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138023.zip",
+    "item_id": "138023",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_138120": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138120/preview/umiusicyan.model3.json",
-    "textures": [
-      "umiusicyan.2048/texture_00.png",
-      "umiusicyan.2048/texture_01.png",
-      "umiusicyan.2048/texture_02.png",
-      "umiusicyan.2048/texture_03.png",
-      "umiusicyan.2048/texture_04.png",
-      "umiusicyan.2048/texture_05.png",
-      "umiusicyan.2048/texture_06.png"
-    ],
-    "mocFile": "umiusicyan.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138120.zip",
+    "item_id": "138120",
+    "has_thumbnail": true,
+    "tag_count": 52
   },
   "nizima_138144": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138144/IDOL/IDOL.model3.json",
-    "textures": [
-      "IDOL.2048/texture_00.png",
-      "IDOL.2048/texture_01.png",
-      "IDOL.2048/texture_02.png",
-      "IDOL.2048/texture_03.png",
-      "IDOL.2048/texture_04.png",
-      "IDOL.2048/texture_05.png",
-      "IDOL.2048/texture_06.png",
-      "IDOL.2048/texture_07.png",
-      "IDOL.2048/texture_08.png",
-      "IDOL.2048/texture_09.png",
-      "IDOL.2048/texture_10.png",
-      "IDOL.2048/texture_11.png",
-      "IDOL.2048/texture_12.png",
-      "IDOL.2048/texture_13.png",
-      "IDOL.2048/texture_14.png",
-      "IDOL.2048/texture_15.png",
-      "IDOL.2048/texture_16.png",
-      "IDOL.2048/texture_17.png",
-      "IDOL.2048/texture_18.png",
-      "IDOL.2048/texture_19.png",
-      "IDOL.2048/texture_20.png"
-    ],
-    "mocFile": "IDOL.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138144.zip",
+    "item_id": "138144",
+    "has_thumbnail": true,
+    "tag_count": 85
   },
   "nizima_138408": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138408/ajisai.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "ajisai.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138408.zip",
+    "item_id": "138408",
+    "has_thumbnail": true,
+    "tag_count": 33
   },
   "nizima_138478": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138478/DILEIXI/DILEIXI.model3.json",
-    "textures": [
-      "DILEIXI.2048/texture_00.png",
-      "DILEIXI.2048/texture_01.png",
-      "DILEIXI.2048/texture_02.png",
-      "DILEIXI.2048/texture_03.png",
-      "DILEIXI.2048/texture_04.png",
-      "DILEIXI.2048/texture_05.png",
-      "DILEIXI.2048/texture_06.png",
-      "DILEIXI.2048/texture_07.png",
-      "DILEIXI.2048/texture_08.png",
-      "DILEIXI.2048/texture_09.png",
-      "DILEIXI.2048/texture_10.png",
-      "DILEIXI.2048/texture_11.png",
-      "DILEIXI.2048/texture_12.png",
-      "DILEIXI.2048/texture_13.png",
-      "DILEIXI.2048/texture_14.png",
-      "DILEIXI.2048/texture_15.png"
-    ],
-    "mocFile": "DILEIXI.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138478.zip",
+    "item_id": "138478",
+    "has_thumbnail": true,
+    "tag_count": 59
   },
   "nizima_138590": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138590/baihu1/baihu1.model3.json",
-    "textures": [
-      "baihu1.4096/texture_00.png",
-      "baihu1.4096/texture_01.png",
-      "baihu1.4096/texture_02.png",
-      "baihu1.4096/texture_03.png",
-      "baihu1.4096/texture_04.png"
-    ],
-    "mocFile": "baihu1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138590.zip",
+    "item_id": "138590",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_138596": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138596/dianzi/dianzi.model3.json",
-    "textures": [
-      "dianzi.2048/texture_00.png",
-      "dianzi.2048/texture_01.png",
-      "dianzi.2048/texture_02.png",
-      "dianzi.2048/texture_03.png"
-    ],
-    "mocFile": "dianzi.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138596.zip",
+    "item_id": "138596",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_138600": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138600/yumekawausagi.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "yumekawausagi.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138600.zip",
+    "item_id": "138600",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_138640": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138640/shiro01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "shiro01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138640.zip",
+    "item_id": "138640",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_138664": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138664/No.001.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "No.001.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138664.zip",
+    "item_id": "138664",
+    "has_thumbnail": true,
+    "tag_count": 37
   },
   "nizima_138669": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138669/gete1/gete1.model3.json",
-    "textures": [
-      "gete1.4096/texture_00.png",
-      "gete1.4096/texture_01.png",
-      "gete1.4096/texture_02.png"
-    ],
-    "mocFile": "gete1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138669.zip",
+    "item_id": "138669",
+    "has_thumbnail": true,
+    "tag_count": 37
   },
   "nizima_138801": {
-    "model3Path": "shinobu_collection/unpacked/nizima_138801/Goth-Neko Magic Girl I-chan.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "Goth-Neko Magic Girl I-chan.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_138801.zip",
+    "item_id": "138801",
+    "has_thumbnail": true,
+    "tag_count": 54
   },
   "nizima_139029": {
-    "model3Path": "shinobu_collection/unpacked/nizima_139029/tenshimeido.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "tenshimeido.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_139029.zip",
+    "item_id": "139029",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_139160": {
-    "model3Path": "shinobu_collection/unpacked/nizima_139160/preview/model_DevilGirl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "model_DevilGirl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_139160.zip",
+    "item_id": "139160",
+    "has_thumbnail": true,
+    "tag_count": 69
   },
   "nizima_139344": {
-    "model3Path": "shinobu_collection/unpacked/nizima_139344/pig1/pig1.model3.json",
-    "textures": [
-      "pig1.4096/texture_00.png",
-      "pig1.4096/texture_01.png",
-      "pig1.4096/texture_02.png",
-      "pig1.4096/texture_03.png",
-      "pig1.4096/texture_04.png"
-    ],
-    "mocFile": "pig1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_139344.zip",
+    "item_id": "139344",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_139394": {
-    "model3Path": "shinobu_collection/unpacked/nizima_139394/yuurei onnnanoko.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "yuurei onnnanoko.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_139394.zip",
+    "item_id": "139394",
+    "has_thumbnail": true,
+    "tag_count": 20
   },
   "nizima_139429": {
-    "model3Path": "shinobu_collection/unpacked/nizima_139429/gakuen1�ｵ�搾ｽｻ�ｭ�厄ｾ�/gakuen1.model3.json",
-    "textures": [
-      "gakuen1.2048/texture_00.png",
-      "gakuen1.2048/texture_01.png",
-      "gakuen1.2048/texture_02.png",
-      "gakuen1.2048/texture_03.png"
-    ],
-    "mocFile": "gakuen1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_139429.zip",
+    "item_id": "139429",
+    "has_thumbnail": true,
+    "tag_count": 66
   },
   "nizima_139436": {
-    "model3Path": "shinobu_collection/unpacked/nizima_139436/preview/UsagiGirly_a.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "UsagiGirly_a.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_139436.zip",
+    "item_id": "139436",
+    "has_thumbnail": true,
+    "tag_count": 61
   },
   "nizima_139693": {
-    "model3Path": "shinobu_collection/unpacked/nizima_139693/kaikogachan.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "kaikogachan.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_139693.zip",
+    "item_id": "139693",
+    "has_thumbnail": true,
+    "tag_count": 26
   },
   "nizima_139797": {
-    "model3Path": "shinobu_collection/unpacked/nizima_139797/gutarahituzi.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "gutarahituzi.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_139797.zip",
+    "item_id": "139797",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_140002": {
-    "model3Path": "shinobu_collection/unpacked/nizima_140002/wanko.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "wanko.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_140002.zip",
+    "item_id": "140002",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_140008": {
-    "model3Path": "shinobu_collection/unpacked/nizima_140008/20260201 vampire/vampire1 gc .model3.json",
-    "textures": [
-      "vampire1 gc .2048/texture_00.png",
-      "vampire1 gc .2048/texture_01.png",
-      "vampire1 gc .2048/texture_02.png",
-      "vampire1 gc .2048/texture_03.png",
-      "vampire1 gc .2048/texture_04.png",
-      "vampire1 gc .2048/texture_05.png",
-      "vampire1 gc .2048/texture_06.png",
-      "vampire1 gc .2048/texture_07.png",
-      "vampire1 gc .2048/texture_08.png",
-      "vampire1 gc .2048/texture_09.png",
-      "vampire1 gc .2048/texture_10.png",
-      "vampire1 gc .2048/texture_11.png",
-      "vampire1 gc .2048/texture_12.png",
-      "vampire1 gc .2048/texture_13.png",
-      "vampire1 gc .2048/texture_14.png",
-      "vampire1 gc .2048/texture_15.png",
-      "vampire1 gc .2048/texture_16.png",
-      "vampire1 gc .2048/texture_17.png",
-      "vampire1 gc .2048/texture_18.png",
-      "vampire1 gc .2048/texture_19.png",
-      "vampire1 gc .2048/texture_20.png"
-    ],
-    "mocFile": "vampire1 gc .moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_140008.zip",
+    "item_id": "140008",
+    "has_thumbnail": true,
+    "tag_count": 63
   },
   "nizima_140144": {
-    "model3Path": "shinobu_collection/unpacked/nizima_140144/black cat/blackcat1.model3.json",
-    "textures": [
-      "blackcat1.2048/texture_00.png",
-      "blackcat1.2048/texture_01.png",
-      "blackcat1.2048/texture_02.png",
-      "blackcat1.2048/texture_03.png"
-    ],
-    "mocFile": "blackcat1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_140144.zip",
+    "item_id": "140144",
+    "has_thumbnail": true,
+    "tag_count": 53
   },
   "nizima_140214": {
-    "model3Path": "shinobu_collection/unpacked/nizima_140214/kemomimisaiba.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "kemomimisaiba.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_140214.zip",
+    "item_id": "140214",
+    "has_thumbnail": true,
+    "tag_count": 30
   },
   "nizima_140514": {
-    "model3Path": "shinobu_collection/unpacked/nizima_140514/preview/SailorBear.model3.json",
-    "textures": [
-      "SailorBear.2048/texture_00.png",
-      "SailorBear.2048/texture_01.png"
-    ],
-    "mocFile": "SailorBear.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_140514.zip",
+    "item_id": "140514",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_140814": {
-    "model3Path": "shinobu_collection/unpacked/nizima_140814/preview/pink_cat.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "pink_cat.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_140814.zip",
+    "item_id": "140814",
+    "has_thumbnail": true,
+    "tag_count": 62
   },
   "nizima_140943": {
-    "model3Path": "shinobu_collection/unpacked/nizima_140943/preview/heroine.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "heroine.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_140943.zip",
+    "item_id": "140943",
+    "has_thumbnail": true,
+    "tag_count": 46
   },
   "nizima_141006": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141006/preview/cat_maid.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "cat_maid.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141006.zip",
+    "item_id": "141006",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_141147": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141147/Sea_angel.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "Sea_angel.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141147.zip",
+    "item_id": "141147",
+    "has_thumbnail": true,
+    "tag_count": 46
   },
   "nizima_141398": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141398/catfood.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "catfood.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141398.zip",
+    "item_id": "141398",
+    "has_thumbnail": true,
+    "tag_count": 53
   },
   "nizima_141661": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141661/sea slug_girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sea slug_girl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141661.zip",
+    "item_id": "141661",
+    "has_thumbnail": true,
+    "tag_count": 19
   },
   "nizima_141672": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141672/white_angel.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "white_angel.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141672.zip",
+    "item_id": "141672",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_141673": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141673/nekote_parts_live2d.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "nekote_parts_live2d.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141673.zip",
+    "item_id": "141673",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_141746": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141746/kirakira_yozora/kirakira_yozora.model3.json",
-    "textures": [
-      "kirakira_yozora.2048/texture_00.png"
-    ],
-    "mocFile": "kirakira_yozora.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141746.zip",
+    "item_id": "141746",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_141908": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141908/itigonoobake.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "itigonoobake.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141908.zip",
+    "item_id": "141908",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_141979": {
-    "model3Path": "shinobu_collection/unpacked/nizima_141979/model.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "model.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_141979.zip",
+    "item_id": "141979",
+    "has_thumbnail": true,
+    "tag_count": 34
   },
   "nizima_142244": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142244/model10.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model10.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142244.zip",
+    "item_id": "142244",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_142349": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142349/punkchan.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "punkchan.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142349.zip",
+    "item_id": "142349",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_142437": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142437/11.model3.json",
-    "textures": [
-      "11.8192/texture_00.png",
-      "11.8192/texture_01.png",
-      "11.8192/texture_02.png"
-    ],
-    "mocFile": "11.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142437.zip",
+    "item_id": "142437",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_142496": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142496/hushimiao/hushimao1.model3.json",
-    "textures": [
-      "hushimao1.2048/texture_00.png",
-      "hushimao1.2048/texture_01.png",
-      "hushimao1.2048/texture_02.png",
-      "hushimao1.2048/texture_03.png",
-      "hushimao1.2048/texture_04.png",
-      "hushimao1.2048/texture_05.png",
-      "hushimao1.2048/texture_06.png",
-      "hushimao1.2048/texture_07.png"
-    ],
-    "mocFile": "hushimao1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142496.zip",
+    "item_id": "142496",
+    "has_thumbnail": true,
+    "tag_count": 66
   },
   "nizima_142620": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142620/preview/blueghost.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png"
-    ],
-    "mocFile": "blueghost.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142620.zip",
+    "item_id": "142620",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_142674": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142674/preview/model_chipmunkgirl2026.model3.json",
-    "textures": [
-      "Model_ChipmunkGirl2026.2048/texture_00.png",
-      "Model_ChipmunkGirl2026.2048/texture_01.png",
-      "Model_ChipmunkGirl2026.2048/texture_02.png",
-      "Model_ChipmunkGirl2026.2048/texture_03.png",
-      "Model_ChipmunkGirl2026.2048/texture_04.png",
-      "Model_ChipmunkGirl2026.2048/texture_05.png",
-      "Model_ChipmunkGirl2026.2048/texture_06.png"
-    ],
-    "mocFile": "Model_ChipmunkGirl2026.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142674.zip",
+    "item_id": "142674",
+    "has_thumbnail": true,
+    "tag_count": 32
   },
   "nizima_142750": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142750/preview/tyuukazyazibani.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "tyuukazyazibani.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142750.zip",
+    "item_id": "142750",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_142766": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142766/MOFA1�費ｾ具ｾ齢迄�ｵ/MOFA1.model3.json",
-    "textures": [
-      "MOFA1.2048/texture_00.png",
-      "MOFA1.2048/texture_01.png",
-      "MOFA1.2048/texture_02.png",
-      "MOFA1.2048/texture_03.png",
-      "MOFA1.2048/texture_04.png"
-    ],
-    "mocFile": "MOFA1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142766.zip",
+    "item_id": "142766",
+    "has_thumbnail": true,
+    "tag_count": 54
   },
   "nizima_142767": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142767/BAIMAO1/BAIMAO1.model3.json",
-    "textures": [
-      "BAIMAO1.2048/texture_00.png",
-      "BAIMAO1.2048/texture_01.png",
-      "BAIMAO1.2048/texture_02.png",
-      "BAIMAO1.2048/texture_03.png",
-      "BAIMAO1.2048/texture_04.png",
-      "BAIMAO1.2048/texture_05.png",
-      "BAIMAO1.2048/texture_06.png",
-      "BAIMAO1.2048/texture_07.png",
-      "BAIMAO1.2048/texture_08.png",
-      "BAIMAO1.2048/texture_09.png",
-      "BAIMAO1.2048/texture_10.png",
-      "BAIMAO1.2048/texture_11.png",
-      "BAIMAO1.2048/texture_12.png"
-    ],
-    "mocFile": "BAIMAO1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142767.zip",
+    "item_id": "142767",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_142779": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142779/BlueCat.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "BlueCat.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142779.zip",
+    "item_id": "142779",
+    "has_thumbnail": true,
+    "tag_count": 30
   },
   "nizima_142809": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142809/TUTU1.model3.json",
-    "textures": [
-      "TUTU1.4096/texture_00.png",
-      "TUTU1.4096/texture_01.png",
-      "TUTU1.4096/texture_02.png"
-    ],
-    "mocFile": "TUTU1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142809.zip",
+    "item_id": "142809",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_142830": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142830/preview/preview.model3.json",
-    "textures": [
-      "preview.2048/texture_00.png"
-    ],
-    "mocFile": "preview.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142830.zip",
+    "item_id": "142830",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_142891": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142891/preview/25d.model3.json",
-    "textures": [
-      "25d.4096/texture_00.png",
-      "25d.4096/texture_01.png",
-      "25d.4096/texture_02.png",
-      "25d.4096/texture_03.png",
-      "25d.4096/texture_04.png",
-      "25d.4096/texture_05.png",
-      "25d.4096/texture_06.png",
-      "25d.4096/texture_07.png",
-      "25d.4096/texture_08.png",
-      "25d.4096/texture_09.png",
-      "25d.4096/texture_10.png",
-      "25d.4096/texture_11.png",
-      "25d.4096/texture_12.png",
-      "25d.4096/texture_13.png",
-      "25d.4096/texture_14.png",
-      "25d.4096/texture_15.png",
-      "25d.4096/texture_16.png",
-      "25d.4096/texture_17.png",
-      "25d.4096/texture_18.png",
-      "25d.4096/texture_19.png",
-      "25d.4096/texture_20.png",
-      "25d.4096/texture_21.png"
-    ],
-    "mocFile": "25d.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142891.zip",
+    "item_id": "142891",
+    "has_thumbnail": true,
+    "tag_count": 34
   },
   "nizima_142896": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142896/pinkumurasakineko.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "pinkumurasakineko.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142896.zip",
+    "item_id": "142896",
+    "has_thumbnail": true,
+    "tag_count": 36
   },
   "nizima_142898": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142898/preview/kurione.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "kurione.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142898.zip",
+    "item_id": "142898",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_142914": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142914/yumeiromazikku.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "yumeiromazikku.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142914.zip",
+    "item_id": "142914",
+    "has_thumbnail": true,
+    "tag_count": 65
   },
   "nizima_142981": {
-    "model3Path": "shinobu_collection/unpacked/nizima_142981/NVPUMAO1.model3.json",
-    "textures": [
-      "NVPUMAO1.4096/texture_00.png"
-    ],
-    "mocFile": "NVPUMAO1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_142981.zip",
+    "item_id": "142981",
+    "has_thumbnail": true,
+    "tag_count": 34
   },
   "nizima_143033": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143033/siroimahousyouzyotyan.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "siroimahousyouzyotyan.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143033.zip",
+    "item_id": "143033",
+    "has_thumbnail": true,
+    "tag_count": 27
   },
   "nizima_143078": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143078/ichigotyan.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "ichigotyan.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143078.zip",
+    "item_id": "143078",
+    "has_thumbnail": true,
+    "tag_count": 59
   },
   "nizima_143140": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143140/8090051e3995ab6bc223aaece7271494/xiaoxiong 1.model3.json",
-    "textures": [
-      "xiaoxiong 1.2048/texture_00.png",
-      "xiaoxiong 1.2048/texture_01.png"
-    ],
-    "mocFile": "xiaoxiong 1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143140.zip",
+    "item_id": "143140",
+    "has_thumbnail": true,
+    "tag_count": 54
   },
   "nizima_143151": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143151/0524/0524.model3.json",
-    "textures": [
-      "0524.2048/texture_00.png",
-      "0524.2048/texture_01.png",
-      "0524.2048/texture_02.png",
-      "0524.2048/texture_03.png",
-      "0524.2048/texture_04.png",
-      "0524.2048/texture_05.png",
-      "0524.2048/texture_06.png"
-    ],
-    "mocFile": "0524.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143151.zip",
+    "item_id": "143151",
+    "has_thumbnail": true,
+    "tag_count": 64
   },
   "nizima_143192": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143192/sewingshhep.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sewingshhep.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143192.zip",
+    "item_id": "143192",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_143224": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143224/preview/nekogataandoroido.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "nekogataandoroido.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143224.zip",
+    "item_id": "143224",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_143235": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143235/preview/26b.model3.json",
-    "textures": [
-      "26b.4096/texture_00.png",
-      "26b.4096/texture_01.png",
-      "26b.4096/texture_02.png",
-      "26b.4096/texture_03.png",
-      "26b.4096/texture_04.png",
-      "26b.4096/texture_05.png",
-      "26b.4096/texture_06.png",
-      "26b.4096/texture_07.png",
-      "26b.4096/texture_08.png",
-      "26b.4096/texture_09.png"
-    ],
-    "mocFile": "26b.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143235.zip",
+    "item_id": "143235",
+    "has_thumbnail": true,
+    "tag_count": 62
   },
   "nizima_143268": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143268/preview/Bunny.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Bunny.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143268.zip",
+    "item_id": "143268",
+    "has_thumbnail": true,
+    "tag_count": 45
   },
   "nizima_143285": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143285/preview/sleepydevil.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "sleepydevil.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143285.zip",
+    "item_id": "143285",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_143311": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143311/sirokuroneko.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "sirokuroneko.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143311.zip",
+    "item_id": "143311",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_143493": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143493/preview/model_cat.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "model_cat.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143493.zip",
+    "item_id": "143493",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_143536": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143536/whiterabbitgirl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "WhiteRabbitGirl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143536.zip",
+    "item_id": "143536",
+    "has_thumbnail": true,
+    "tag_count": 30
   },
   "nizima_143620": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143620/Kanichan_00.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Kanichan_00.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143620.zip",
+    "item_id": "143620",
+    "has_thumbnail": true,
+    "tag_count": 46
   },
   "nizima_143628": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143628/nekomimi_model.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "nekomimi_model.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143628.zip",
+    "item_id": "143628",
+    "has_thumbnail": true,
+    "tag_count": 57
   },
   "nizima_143663": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143663/preview/c-1.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "C-1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143663.zip",
+    "item_id": "143663",
+    "has_thumbnail": true,
+    "tag_count": 40
   },
   "nizima_143690": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143690/preview/27.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "27.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143690.zip",
+    "item_id": "143690",
+    "has_thumbnail": true,
+    "tag_count": 60
   },
   "nizima_143713": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143713/12.model3.json",
-    "textures": [
-      "12.8192/texture_00.png",
-      "12.8192/texture_01.png",
-      "12.8192/texture_02.png"
-    ],
-    "mocFile": "12.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143713.zip",
+    "item_id": "143713",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_143743": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143743/sisuta-nizima.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png"
-    ],
-    "mocFile": "sisuta-nizima.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143743.zip",
+    "item_id": "143743",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_143754": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143754/alien girl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "alien girl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143754.zip",
+    "item_id": "143754",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_143773": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143773/preview/Fox_a.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "Fox_a.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143773.zip",
+    "item_id": "143773",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_143807": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143807/preview/shirohana.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "shirohana.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143807.zip",
+    "item_id": "143807",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_143811": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143811/jiangshinurse.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "jiangshinurse.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143811.zip",
+    "item_id": "143811",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_143843": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143843/preview/StellaAngel.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "StellaAngel.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143843.zip",
+    "item_id": "143843",
+    "has_thumbnail": true,
+    "tag_count": 56
   },
   "nizima_143847": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143847/preview/RosesGirl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "RosesGirl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143847.zip",
+    "item_id": "143847",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_143872": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143872/preview/preview.model3.json",
-    "textures": [
-      "preview.2048/texture_00.png",
-      "preview.2048/texture_01.png",
-      "preview.2048/texture_02.png"
-    ],
-    "mocFile": "preview.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143872.zip",
+    "item_id": "143872",
+    "has_thumbnail": true,
+    "tag_count": 37
   },
   "nizima_143877": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143877/hasami.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "hasami.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143877.zip",
+    "item_id": "143877",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_143878": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143878/preview/WHITE_BAT_v01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "WHITE_BAT_v01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143878.zip",
+    "item_id": "143878",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_143922": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143922/huwapoppu ga-ru.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "huwapoppu ga-ru.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143922.zip",
+    "item_id": "143922",
+    "has_thumbnail": true,
+    "tag_count": 20
   },
   "nizima_143941": {
-    "model3Path": "shinobu_collection/unpacked/nizima_143941/modeldata.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "modeldata.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_143941.zip",
+    "item_id": "143941",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_144015": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144015/preview/datenshi.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "datenshi.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144015.zip",
+    "item_id": "144015",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_144033": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144033/V8/V8.model3.json",
-    "textures": [
-      "V8.4096/texture_00.png",
-      "V8.4096/texture_01.png",
-      "V8.4096/texture_02.png",
-      "V8.4096/texture_03.png"
-    ],
-    "mocFile": "V8.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144033.zip",
+    "item_id": "144033",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_144086": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144086/preview/preview.model3.json",
-    "textures": [
-      "preview.2048/texture_00.png",
-      "preview.2048/texture_01.png"
-    ],
-    "mocFile": "preview.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144086.zip",
+    "item_id": "144086",
+    "has_thumbnail": true,
+    "tag_count": 31
   },
   "nizima_144087": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144087/preview/silver_fox.model3.json",
-    "textures": [
-      "silver_fox.8192/texture_00.png"
-    ],
-    "mocFile": "silver_fox.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144087.zip",
+    "item_id": "144087",
+    "has_thumbnail": true,
+    "tag_count": 60
   },
   "nizima_144119": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144119/sabukaruneko.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "sabukaruneko.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144119.zip",
+    "item_id": "144119",
+    "has_thumbnail": true,
+    "tag_count": 45
   },
   "nizima_144140": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144140/kedarugemeido.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "kedarugemeido.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144140.zip",
+    "item_id": "144140",
+    "has_thumbnail": true,
+    "tag_count": 29
   },
   "nizima_144182": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144182/No.20.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "No.20.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144182.zip",
+    "item_id": "144182",
+    "has_thumbnail": true,
+    "tag_count": 59
   },
   "nizima_144227": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144227/preview/WaKituneTyan.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "WaKituneTyan.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144227.zip",
+    "item_id": "144227",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_144283": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144283/preview/torikera.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png"
-    ],
-    "mocFile": "torikera.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144283.zip",
+    "item_id": "144283",
+    "has_thumbnail": true,
+    "tag_count": 5
   },
   "nizima_144290": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144290/short_girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "short_girl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144290.zip",
+    "item_id": "144290",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_144299": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144299/Lily_Garden_003_5.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png",
-      "textures/texture_06.png",
-      "textures/texture_07.png",
-      "textures/texture_08.png",
-      "textures/texture_09.png",
-      "textures/texture_10.png",
-      "textures/texture_11.png"
-    ],
-    "mocFile": "Lily_Garden_003_5.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144299.zip",
+    "item_id": "144299",
+    "has_thumbnail": true,
+    "tag_count": 50
   },
   "nizima_144326": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144326/preview/Blue_White_OP_00.model3.json",
-    "textures": [
-      "Blue_White_OP_00.2048/texture_00.png",
-      "Blue_White_OP_00.2048/texture_01.png"
-    ],
-    "mocFile": "Blue_White_OP_00.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144326.zip",
+    "item_id": "144326",
+    "has_thumbnail": true,
+    "tag_count": 31
   },
   "nizima_144358": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144358/ChainaRyu_test.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "ChainaRyu_test.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144358.zip",
+    "item_id": "144358",
+    "has_thumbnail": true,
+    "tag_count": 34
   },
   "nizima_144369": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144369/maximixie.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "maximixie.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144369.zip",
+    "item_id": "144369",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_144390": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144390/cocktail.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "cocktail.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144390.zip",
+    "item_id": "144390",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_144408": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144408/preview/Live2D_ao.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "Live2D_ao.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144408.zip",
+    "item_id": "144408",
+    "has_thumbnail": true,
+    "tag_count": 66
   },
   "nizima_144576": {
-    "model3Path": "shinobu_collection/unpacked/nizima_144576/preview/colorful1.model3.json",
-    "textures": [
-      "colorful1.2048/texture_00.png",
-      "colorful1.2048/texture_01.png",
-      "colorful1.2048/texture_02.png"
-    ],
-    "mocFile": "colorful1.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_144576.zip",
+    "item_id": "144576",
+    "has_thumbnail": true,
+    "tag_count": 67
   },
   "nizima_23964": {
-    "model3Path": "shinobu_collection/unpacked/nizima_23964/youkon.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "youkon.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_23964.zip",
+    "item_id": "23964",
+    "has_thumbnail": true,
+    "tag_count": 45
   },
   "nizima_25704": {
-    "model3Path": "shinobu_collection/unpacked/nizima_25704/preview/maid.model3.json",
-    "textures": [
-      "maid.2048/texture_00.png"
-    ],
-    "mocFile": "maid.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_25704.zip",
+    "item_id": "25704",
+    "has_thumbnail": true,
+    "tag_count": 27
   },
   "nizima_28254": {
-    "model3Path": "shinobu_collection/unpacked/nizima_28254/ava001.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "ava001.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_28254.zip",
+    "item_id": "28254",
+    "has_thumbnail": true,
+    "tag_count": 44
   },
   "nizima_30669": {
-    "model3Path": "shinobu_collection/unpacked/nizima_30669/angel.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "angel.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_30669.zip",
+    "item_id": "30669",
+    "has_thumbnail": true,
+    "tag_count": 33
   },
   "nizima_32823": {
-    "model3Path": "shinobu_collection/unpacked/nizima_32823/wolf.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "wolf.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_32823.zip",
+    "item_id": "32823",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_35835": {
-    "model3Path": "shinobu_collection/unpacked/nizima_35835/nekosister.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "nekosister.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_35835.zip",
+    "item_id": "35835",
+    "has_thumbnail": true,
+    "tag_count": 43
   },
   "nizima_37197": {
-    "model3Path": "shinobu_collection/unpacked/nizima_37197/model00.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model00.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_37197.zip",
+    "item_id": "37197",
+    "has_thumbnail": true,
+    "tag_count": 37
   },
   "nizima_40464": {
-    "model3Path": "shinobu_collection/unpacked/nizima_40464/avt.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "avt.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_40464.zip",
+    "item_id": "40464",
+    "has_thumbnail": true,
+    "tag_count": 49
   },
   "nizima_46476": {
-    "model3Path": "shinobu_collection/unpacked/nizima_46476/model03.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model03.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_46476.zip",
+    "item_id": "46476",
+    "has_thumbnail": true,
+    "tag_count": 32
   },
   "nizima_47655": {
-    "model3Path": "shinobu_collection/unpacked/nizima_47655/vvv7.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "vvv7.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_47655.zip",
+    "item_id": "47655",
+    "has_thumbnail": true,
+    "tag_count": 34
   },
   "nizima_48129": {
-    "model3Path": "shinobu_collection/unpacked/nizima_48129/akuma.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png"
-    ],
-    "mocFile": "akuma.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_48129.zip",
+    "item_id": "48129",
+    "has_thumbnail": true,
+    "tag_count": 42
   },
   "nizima_51345": {
-    "model3Path": "shinobu_collection/unpacked/nizima_51345/preview/neko/neko.model3.json",
-    "textures": [
-      "neko.2048/texture_00.png",
-      "neko.2048/texture_01.png"
-    ],
-    "mocFile": "neko.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_51345.zip",
+    "item_id": "51345",
+    "has_thumbnail": true,
+    "tag_count": 40
   },
   "nizima_54717": {
-    "model3Path": "shinobu_collection/unpacked/nizima_54717/model06preview.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model06preview.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_54717.zip",
+    "item_id": "54717",
+    "has_thumbnail": true,
+    "tag_count": 34
   },
   "nizima_55785": {
-    "model3Path": "shinobu_collection/unpacked/nizima_55785/柴犬娘/柴犬娘.model3.json",
-    "textures": [
-      "柴犬娘.2048/texture_00.png",
-      "柴犬娘.2048/texture_01.png",
-      "柴犬娘.2048/texture_02.png"
-    ],
-    "mocFile": "柴犬娘.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_55785.zip",
+    "item_id": "55785",
+    "has_thumbnail": true,
+    "tag_count": 55
   },
   "nizima_55953": {
-    "model3Path": "shinobu_collection/unpacked/nizima_55953/Littledevildressschooluniformswimsuit/Littledevildressschooluniformswimsuit.model3.json",
-    "textures": [
-      "Littledevildressschooluniformswimsuit.2048/texture_00.png",
-      "Littledevildressschooluniformswimsuit.2048/texture_01.png",
-      "Littledevildressschooluniformswimsuit.2048/texture_02.png",
-      "Littledevildressschooluniformswimsuit.2048/texture_03.png",
-      "Littledevildressschooluniformswimsuit.2048/texture_04.png",
-      "Littledevildressschooluniformswimsuit.2048/texture_05.png",
-      "Littledevildressschooluniformswimsuit.2048/texture_06.png"
-    ],
-    "mocFile": "Littledevildressschooluniformswimsuit.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_55953.zip",
+    "item_id": "55953",
+    "has_thumbnail": true,
+    "tag_count": 39
   },
   "nizima_61251": {
-    "model3Path": "shinobu_collection/unpacked/nizima_61251/custom girl.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png",
-      "textures/texture_06.png",
-      "textures/texture_07.png",
-      "textures/texture_08.png",
-      "textures/texture_09.png"
-    ],
-    "mocFile": "custom girl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_61251.zip",
+    "item_id": "61251",
+    "has_thumbnail": true,
+    "tag_count": 32
   },
   "nizima_69624": {
-    "model3Path": "shinobu_collection/unpacked/nizima_69624/nekomimi_meido.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "nekomimi_meido.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_69624.zip",
+    "item_id": "69624",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_69753": {
-    "model3Path": "shinobu_collection/unpacked/nizima_69753/cat_girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "cat_girl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_69753.zip",
+    "item_id": "69753",
+    "has_thumbnail": true,
+    "tag_count": 46
   },
   "nizima_69828": {
-    "model3Path": "shinobu_collection/unpacked/nizima_69828/bunnychanre.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "bunnychanre.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_69828.zip",
+    "item_id": "69828",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_74439": {
-    "model3Path": "shinobu_collection/unpacked/nizima_74439/model07prv.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model07prv.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_74439.zip",
+    "item_id": "74439",
+    "has_thumbnail": true,
+    "tag_count": 47
   },
   "nizima_76506": {
-    "model3Path": "shinobu_collection/unpacked/nizima_76506/preview/marin01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "marin01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_76506.zip",
+    "item_id": "76506",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_77595": {
-    "model3Path": "shinobu_collection/unpacked/nizima_77595/model08prv.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "model08prv.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_77595.zip",
+    "item_id": "77595",
+    "has_thumbnail": true,
+    "tag_count": 32
   },
   "nizima_78132": {
-    "model3Path": "shinobu_collection/unpacked/nizima_78132/preview/nurse01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "nurse01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_78132.zip",
+    "item_id": "78132",
+    "has_thumbnail": true,
+    "tag_count": 41
   },
   "nizima_78216": {
-    "model3Path": "shinobu_collection/unpacked/nizima_78216/preview/blackcat.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png"
-    ],
-    "mocFile": "blackcat.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_78216.zip",
+    "item_id": "78216",
+    "has_thumbnail": true,
+    "tag_count": 30
   },
   "nizima_78486": {
-    "model3Path": "shinobu_collection/unpacked/nizima_78486/preview/owara_komugi.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "owara_komugi.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_78486.zip",
+    "item_id": "78486",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_80361": {
-    "model3Path": "shinobu_collection/unpacked/nizima_80361/preview/ziraitikuwa.model3.json",
-    "textures": [
-      "ziraitikuwa.2048/texture_00.png",
-      "ziraitikuwa.2048/texture_01.png",
-      "ziraitikuwa.2048/texture_02.png",
-      "ziraitikuwa.2048/texture_03.png",
-      "ziraitikuwa.2048/texture_04.png",
-      "ziraitikuwa.2048/texture_05.png",
-      "ziraitikuwa.2048/texture_06.png",
-      "ziraitikuwa.2048/texture_07.png",
-      "ziraitikuwa.2048/texture_08.png",
-      "ziraitikuwa.2048/texture_09.png",
-      "ziraitikuwa.2048/texture_10.png"
-    ],
-    "mocFile": "ziraitikuwa.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_80361.zip",
+    "item_id": "80361",
+    "has_thumbnail": true,
+    "tag_count": 35
   },
   "nizima_80373": {
-    "model3Path": "shinobu_collection/unpacked/nizima_80373/preview/catgirl_cus01.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "catgirl_cus01.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_80373.zip",
+    "item_id": "80373",
+    "has_thumbnail": true,
+    "tag_count": 46
   },
   "nizima_84591": {
-    "model3Path": "shinobu_collection/unpacked/nizima_84591/preview/cat_girl.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "cat_girl.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_84591.zip",
+    "item_id": "84591",
+    "has_thumbnail": true,
+    "tag_count": 40
   },
   "nizima_93258": {
-    "model3Path": "shinobu_collection/unpacked/nizima_93258/tibitikuwa.model3.json",
-    "textures": [
-      "textures/texture_00.png",
-      "textures/texture_01.png",
-      "textures/texture_02.png",
-      "textures/texture_03.png",
-      "textures/texture_04.png",
-      "textures/texture_05.png",
-      "textures/texture_06.png"
-    ],
-    "mocFile": "tibitikuwa.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_93258.zip",
+    "item_id": "93258",
+    "has_thumbnail": true,
+    "tag_count": 41
   },
   "nizima_95928": {
-    "model3Path": "shinobu_collection/unpacked/nizima_95928/xukai_prv.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "xukai_prv.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_95928.zip",
+    "item_id": "95928",
+    "has_thumbnail": true,
+    "tag_count": 51
   },
   "nizima_98085": {
-    "model3Path": "shinobu_collection/unpacked/nizima_98085/kyuketuki.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "kyuketuki.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_98085.zip",
+    "item_id": "98085",
+    "has_thumbnail": true,
+    "tag_count": 48
   },
   "nizima_98139": {
-    "model3Path": "shinobu_collection/unpacked/nizima_98139/preview/origin2_live2d.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "origin2_live2d.moc3"
+    "collection": "shinobu_collection",
+    "zip": "nizima_98139.zip",
+    "item_id": "98139",
+    "has_thumbnail": true,
+    "tag_count": 70
   },
   "nizima_113100": {
-    "model3Path": "nana_collection/unpacked/nizima_113100/202404szhnV2TG.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "202404szhnV2TG.moc3"
+    "collection": "nana_collection",
+    "zip": "nizima_113100.zip",
+    "item_id": "113100",
+    "has_thumbnail": true,
+    "tag_count": 38
   },
   "nizima_139825": {
-    "model3Path": "nana_collection/unpacked/nizima_139825/202509szhnV2TG0.model3.json",
-    "textures": [
-      "textures/texture_00.png"
-    ],
-    "mocFile": "202509szhnV2TG0.moc3"
+    "collection": "nana_collection",
+    "zip": "nizima_139825.zip",
+    "item_id": "139825",
+    "has_thumbnail": true,
+    "tag_count": 42
+  },
+  "nizima_105147": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_105147.zip",
+    "item_id": "105147",
+    "has_thumbnail": true,
+    "tag_count": 40
+  },
+  "nizima_108642": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_108642.zip",
+    "item_id": "108642",
+    "has_thumbnail": true,
+    "tag_count": 43
+  },
+  "nizima_109119": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_109119.zip",
+    "item_id": "109119",
+    "has_thumbnail": true,
+    "tag_count": 14
+  },
+  "nizima_109692": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_109692.zip",
+    "item_id": "109692",
+    "has_thumbnail": true,
+    "tag_count": 60
+  },
+  "nizima_110328": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_110328.zip",
+    "item_id": "110328",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_111873": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_111873.zip",
+    "item_id": "111873",
+    "has_thumbnail": true,
+    "tag_count": 55
+  },
+  "nizima_112674": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_112674.zip",
+    "item_id": "112674",
+    "has_thumbnail": true,
+    "tag_count": 18
+  },
+  "nizima_116178": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_116178.zip",
+    "item_id": "116178",
+    "has_thumbnail": true,
+    "tag_count": 6
+  },
+  "nizima_117711": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_117711.zip",
+    "item_id": "117711",
+    "has_thumbnail": true,
+    "tag_count": 36
+  },
+  "nizima_120873": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_120873.zip",
+    "item_id": "120873",
+    "has_thumbnail": true,
+    "tag_count": 26
+  },
+  "nizima_120996": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_120996.zip",
+    "item_id": "120996",
+    "has_thumbnail": true,
+    "tag_count": 34
+  },
+  "nizima_121209": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_121209.zip",
+    "item_id": "121209",
+    "has_thumbnail": true,
+    "tag_count": 34
+  },
+  "nizima_121548": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_121548.zip",
+    "item_id": "121548",
+    "has_thumbnail": true,
+    "tag_count": 38
+  },
+  "nizima_122178": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_122178.zip",
+    "item_id": "122178",
+    "has_thumbnail": true,
+    "tag_count": 42
+  },
+  "nizima_123060": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_123060.zip",
+    "item_id": "123060",
+    "has_thumbnail": true,
+    "tag_count": 23
+  },
+  "nizima_123099": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_123099.zip",
+    "item_id": "123099",
+    "has_thumbnail": true,
+    "tag_count": 37
+  },
+  "nizima_124180": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_124180.zip",
+    "item_id": "124180",
+    "has_thumbnail": true,
+    "tag_count": 31
+  },
+  "nizima_125049": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_125049.zip",
+    "item_id": "125049",
+    "has_thumbnail": true,
+    "tag_count": 11
+  },
+  "nizima_125424": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_125424.zip",
+    "item_id": "125424",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_125477": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_125477.zip",
+    "item_id": "125477",
+    "has_thumbnail": true,
+    "tag_count": 11
+  },
+  "nizima_125529": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_125529.zip",
+    "item_id": "125529",
+    "has_thumbnail": true,
+    "tag_count": 37
+  },
+  "nizima_125564": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_125564.zip",
+    "item_id": "125564",
+    "has_thumbnail": true,
+    "tag_count": 34
+  },
+  "nizima_125786": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_125786.zip",
+    "item_id": "125786",
+    "has_thumbnail": true,
+    "tag_count": 10
+  },
+  "nizima_125909": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_125909.zip",
+    "item_id": "125909",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_125942": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_125942.zip",
+    "item_id": "125942",
+    "has_thumbnail": true,
+    "tag_count": 44
+  },
+  "nizima_126091": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_126091.zip",
+    "item_id": "126091",
+    "has_thumbnail": true,
+    "tag_count": 46
+  },
+  "nizima_126337": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_126337.zip",
+    "item_id": "126337",
+    "has_thumbnail": true,
+    "tag_count": 50
+  },
+  "nizima_126678": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_126678.zip",
+    "item_id": "126678",
+    "has_thumbnail": true,
+    "tag_count": 14
+  },
+  "nizima_128349": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_128349.zip",
+    "item_id": "128349",
+    "has_thumbnail": true,
+    "tag_count": 14
+  },
+  "nizima_128489": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_128489.zip",
+    "item_id": "128489",
+    "has_thumbnail": true,
+    "tag_count": 24
+  },
+  "nizima_130516": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_130516.zip",
+    "item_id": "130516",
+    "has_thumbnail": true,
+    "tag_count": 38
+  },
+  "nizima_131066": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_131066.zip",
+    "item_id": "131066",
+    "has_thumbnail": true,
+    "tag_count": 14
+  },
+  "nizima_131109": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_131109.zip",
+    "item_id": "131109",
+    "has_thumbnail": true,
+    "tag_count": 51
+  },
+  "nizima_131953": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_131953.zip",
+    "item_id": "131953",
+    "has_thumbnail": true,
+    "tag_count": 50
+  },
+  "nizima_132802": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_132802.zip",
+    "item_id": "132802",
+    "has_thumbnail": true,
+    "tag_count": 65
+  },
+  "nizima_132834": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_132834.zip",
+    "item_id": "132834",
+    "has_thumbnail": true,
+    "tag_count": 43
+  },
+  "nizima_132835": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_132835.zip",
+    "item_id": "132835",
+    "has_thumbnail": true,
+    "tag_count": 51
+  },
+  "nizima_133157": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_133157.zip",
+    "item_id": "133157",
+    "has_thumbnail": true,
+    "tag_count": 26
+  },
+  "nizima_133182": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_133182.zip",
+    "item_id": "133182",
+    "has_thumbnail": true,
+    "tag_count": 23
+  },
+  "nizima_133284": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_133284.zip",
+    "item_id": "133284",
+    "has_thumbnail": true,
+    "tag_count": 67
+  },
+  "nizima_133948": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_133948.zip",
+    "item_id": "133948",
+    "has_thumbnail": true,
+    "tag_count": 40
+  },
+  "nizima_134517": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_134517.zip",
+    "item_id": "134517",
+    "has_thumbnail": true,
+    "tag_count": 43
+  },
+  "nizima_134689": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_134689.zip",
+    "item_id": "134689",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_135126": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_135126.zip",
+    "item_id": "135126",
+    "has_thumbnail": true,
+    "tag_count": 39
+  },
+  "nizima_135364": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_135364.zip",
+    "item_id": "135364",
+    "has_thumbnail": true,
+    "tag_count": 61
+  },
+  "nizima_136418": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_136418.zip",
+    "item_id": "136418",
+    "has_thumbnail": true,
+    "tag_count": 25
+  },
+  "nizima_136788": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_136788.zip",
+    "item_id": "136788",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_137876": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_137876.zip",
+    "item_id": "137876",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_138466": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_138466.zip",
+    "item_id": "138466",
+    "has_thumbnail": true,
+    "tag_count": 26
+  },
+  "nizima_138502": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_138502.zip",
+    "item_id": "138502",
+    "has_thumbnail": true,
+    "tag_count": 46
+  },
+  "nizima_138504": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_138504.zip",
+    "item_id": "138504",
+    "has_thumbnail": true,
+    "tag_count": 46
+  },
+  "nizima_138509": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_138509.zip",
+    "item_id": "138509",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_139000": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_139000.zip",
+    "item_id": "139000",
+    "has_thumbnail": true,
+    "tag_count": 41
+  },
+  "nizima_139604": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_139604.zip",
+    "item_id": "139604",
+    "has_thumbnail": true,
+    "tag_count": 24
+  },
+  "nizima_139929": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_139929.zip",
+    "item_id": "139929",
+    "has_thumbnail": true,
+    "tag_count": 20
+  },
+  "nizima_140223": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_140223.zip",
+    "item_id": "140223",
+    "has_thumbnail": true,
+    "tag_count": 9
+  },
+  "nizima_140556": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_140556.zip",
+    "item_id": "140556",
+    "has_thumbnail": true,
+    "tag_count": 41
+  },
+  "nizima_140574": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_140574.zip",
+    "item_id": "140574",
+    "has_thumbnail": true,
+    "tag_count": 29
+  },
+  "nizima_140696": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_140696.zip",
+    "item_id": "140696",
+    "has_thumbnail": true,
+    "tag_count": 55
+  },
+  "nizima_141663": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_141663.zip",
+    "item_id": "141663",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_141664": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_141664.zip",
+    "item_id": "141664",
+    "has_thumbnail": true,
+    "tag_count": 10
+  },
+  "nizima_141665": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_141665.zip",
+    "item_id": "141665",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_142025": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_142025.zip",
+    "item_id": "142025",
+    "has_thumbnail": true,
+    "tag_count": 72
+  },
+  "nizima_142063": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_142063.zip",
+    "item_id": "142063",
+    "has_thumbnail": true,
+    "tag_count": 34
+  },
+  "nizima_142249": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_142249.zip",
+    "item_id": "142249",
+    "has_thumbnail": true,
+    "tag_count": 12
+  },
+  "nizima_142462": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_142462.zip",
+    "item_id": "142462",
+    "has_thumbnail": true,
+    "tag_count": 15
+  },
+  "nizima_142662": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_142662.zip",
+    "item_id": "142662",
+    "has_thumbnail": true,
+    "tag_count": 25
+  },
+  "nizima_142848": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_142848.zip",
+    "item_id": "142848",
+    "has_thumbnail": true,
+    "tag_count": 49
+  },
+  "nizima_142894": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_142894.zip",
+    "item_id": "142894",
+    "has_thumbnail": true,
+    "tag_count": 59
+  },
+  "nizima_143049": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143049.zip",
+    "item_id": "143049",
+    "has_thumbnail": true,
+    "tag_count": 15
+  },
+  "nizima_143273": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143273.zip",
+    "item_id": "143273",
+    "has_thumbnail": true,
+    "tag_count": 13
+  },
+  "nizima_143307": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143307.zip",
+    "item_id": "143307",
+    "has_thumbnail": true,
+    "tag_count": 33
+  },
+  "nizima_143398": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143398.zip",
+    "item_id": "143398",
+    "has_thumbnail": true,
+    "tag_count": 6
+  },
+  "nizima_143458": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143458.zip",
+    "item_id": "143458",
+    "has_thumbnail": true,
+    "tag_count": 36
+  },
+  "nizima_143520": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143520.zip",
+    "item_id": "143520",
+    "has_thumbnail": true,
+    "tag_count": 28
+  },
+  "nizima_143642": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143642.zip",
+    "item_id": "143642",
+    "has_thumbnail": true,
+    "tag_count": 12
+  },
+  "nizima_143842": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143842.zip",
+    "item_id": "143842",
+    "has_thumbnail": true,
+    "tag_count": 21
+  },
+  "nizima_143913": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_143913.zip",
+    "item_id": "143913",
+    "has_thumbnail": true,
+    "tag_count": 14
+  },
+  "nizima_144005": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144005.zip",
+    "item_id": "144005",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_144296": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144296.zip",
+    "item_id": "144296",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_144428": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144428.zip",
+    "item_id": "144428",
+    "has_thumbnail": true,
+    "tag_count": 36
+  },
+  "nizima_144435": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144435.zip",
+    "item_id": "144435",
+    "has_thumbnail": true,
+    "tag_count": 50
+  },
+  "nizima_144470": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144470.zip",
+    "item_id": "144470",
+    "has_thumbnail": true,
+    "tag_count": 14
+  },
+  "nizima_144474": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144474.zip",
+    "item_id": "144474",
+    "has_thumbnail": true,
+    "tag_count": 14
+  },
+  "nizima_144482": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144482.zip",
+    "item_id": "144482",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_144483": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144483.zip",
+    "item_id": "144483",
+    "has_thumbnail": true,
+    "tag_count": 52
+  },
+  "nizima_144497": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_144497.zip",
+    "item_id": "144497",
+    "has_thumbnail": true,
+    "tag_count": 50
+  },
+  "nizima_23013": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_23013.zip",
+    "item_id": "23013",
+    "has_thumbnail": true,
+    "tag_count": 25
+  },
+  "nizima_43551": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_43551.zip",
+    "item_id": "43551",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_46593": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_46593.zip",
+    "item_id": "46593",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_53532": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_53532.zip",
+    "item_id": "53532",
+    "has_thumbnail": true,
+    "tag_count": 12
+  },
+  "nizima_58065": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_58065.zip",
+    "item_id": "58065",
+    "has_thumbnail": true,
+    "tag_count": 24
+  },
+  "nizima_65220": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_65220.zip",
+    "item_id": "65220",
+    "has_thumbnail": true,
+    "tag_count": 42
+  },
+  "nizima_67821": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_67821.zip",
+    "item_id": "67821",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_68916": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_68916.zip",
+    "item_id": "68916",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_70662": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_70662.zip",
+    "item_id": "70662",
+    "has_thumbnail": true,
+    "tag_count": 28
+  },
+  "nizima_70959": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_70959.zip",
+    "item_id": "70959",
+    "has_thumbnail": true,
+    "tag_count": 39
+  },
+  "nizima_72627": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_72627.zip",
+    "item_id": "72627",
+    "has_thumbnail": true,
+    "tag_count": 28
+  },
+  "nizima_77529": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_77529.zip",
+    "item_id": "77529",
+    "has_thumbnail": true,
+    "tag_count": 37
+  },
+  "nizima_78438": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_78438.zip",
+    "item_id": "78438",
+    "has_thumbnail": false,
+    "tag_count": 0
+  },
+  "nizima_84111": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_84111.zip",
+    "item_id": "84111",
+    "has_thumbnail": true,
+    "tag_count": 9
+  },
+  "nizima_87426": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_87426.zip",
+    "item_id": "87426",
+    "has_thumbnail": true,
+    "tag_count": 30
+  },
+  "nizima_87834": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_87834.zip",
+    "item_id": "87834",
+    "has_thumbnail": true,
+    "tag_count": 19
+  },
+  "nizima_88707": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_88707.zip",
+    "item_id": "88707",
+    "has_thumbnail": true,
+    "tag_count": 43
+  },
+  "nizima_92544": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_92544.zip",
+    "item_id": "92544",
+    "has_thumbnail": true,
+    "tag_count": 48
+  },
+  "nizima_94041": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_94041.zip",
+    "item_id": "94041",
+    "has_thumbnail": true,
+    "tag_count": 29
+  },
+  "nizima_94314": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_94314.zip",
+    "item_id": "94314",
+    "has_thumbnail": true,
+    "tag_count": 56
+  },
+  "nizima_95328": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_95328.zip",
+    "item_id": "95328",
+    "has_thumbnail": true,
+    "tag_count": 61
+  },
+  "nizima_95787": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_95787.zip",
+    "item_id": "95787",
+    "has_thumbnail": true,
+    "tag_count": 14
+  },
+  "nizima_97044": {
+    "collection": "shinobu_second_collection",
+    "zip": "nizima_97044.zip",
+    "item_id": "97044",
+    "has_thumbnail": true,
+    "tag_count": 35
   }
 }
