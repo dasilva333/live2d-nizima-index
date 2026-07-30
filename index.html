@@ -417,16 +417,17 @@
 
     <div class="stats-bar">
         <div class="stats-content">
-            <div class="stat-item">Models: <span class="stat-val" id="stat-models">307</span></div>
-            <div class="stat-item">Collections: <span class="stat-val">5</span></div>
-            <div class="stat-item">AI Tags Cached: <span class="stat-val" id="stat-tags">307</span></div>
+            <div class="stat-item">Models: <span class="stat-val" id="stat-models">417</span></div>
+            <div class="stat-item">Collections: <span class="stat-val">6</span></div>
+            <div class="stat-item">AI Tags Cached: <span class="stat-val" id="stat-tags">408</span></div>
             <div class="stat-item">Engine: <span class="stat-val">Cubism 3/4 SDK</span></div>
         </div>
     </div>
 
     <div class="filter-section" id="filter-pills">
-        <button class="filter-pill active" onclick="setCollection('All', this)">All (307)</button>
-        <button class="filter-pill" onclick="setCollection('Shinobu Collection', this)">Shinobu (201)</button>
+        <button class="filter-pill active" onclick="setCollection('All', this)">All (417)</button>
+        <button class="filter-pill" onclick="setCollection('Shinobu Collection', this)">Shinobu I (201)</button>
+        <button class="filter-pill" onclick="setCollection('Shinobu Second Collection', this)">Shinobu II (110)</button>
         <button class="filter-pill" onclick="setCollection('Richard Collection', this)">Richard (86)</button>
         <button class="filter-pill" onclick="setCollection('Initial Batch', this)">Initial Batch (11)</button>
         <button class="filter-pill" onclick="setCollection('Kyo Collection', this)">Kyo (7)</button>
@@ -453,7 +454,7 @@
     </div>
 
     <footer>
-        Nizima Live2D Archive &bull; Catalogs 307 Live2D Cubism Models &bull; Built with 🌸 Antigravity
+        Nizima Live2D Archive &bull; Catalogs 417 Live2D Cubism Models across 6 Collections &bull; Built with 🌸 Antigravity
     </footer>
 
     <script>
@@ -499,7 +500,7 @@
                 const tags = tagsCache[c.id] || [];
                 const matchesSearch = !query || 
                     c.id.toLowerCase().includes(query) || 
-                    c.name.toLowerCase().includes(query) ||
+                    c.item_id.toLowerCase().includes(query) ||
                     tags.some(t => t.toLowerCase().includes(query));
 
                 return matchesCol && matchesSearch;
@@ -523,18 +524,19 @@
 
             grid.innerHTML = list.map(c => {
                 const thumbPath = `thumbnails/${c.id}.png`;
+                const label = c.id.replace('nizima_', '#');
 
                 return `
                     <div class="card" onclick="openModal('${c.id}')">
                         <div class="card-thumb">
-                            <img src="${thumbPath}" alt="${c.name}" loading="lazy" onerror="handleThumbError(this)">
+                            <img src="${thumbPath}" alt="${label}" loading="lazy" onerror="handleThumbError(this)">
                         </div>
                         <div class="card-body">
                             <div class="badge">${c.collection}</div>
-                            <div class="card-title">${c.name}</div>
+                            <div class="card-title">${label}</div>
                             <div class="card-meta">
-                                <span>Textures: ${c.texturesCount}</span>
-                                <span>Motions: ${c.motionCount}</span>
+                                <span>${c.collection}</span>
+                                <span><a href="${c.source_url}" target="_blank" style="color:var(--accent-gold);text-decoration:none;" onclick="event.stopPropagation()">nizima ↗</a></span>
                             </div>
                         </div>
                     </div>
@@ -553,13 +555,12 @@
             const tagsContainer = document.getElementById('lightbox-tags');
 
             img.src = `thumbnails/${char.id}.png`;
-            title.innerText = char.name;
+            title.innerText = char.id.replace('nizima_', 'Model #');
 
             subtitle.innerHTML = `
                 <span><strong>Collection:</strong> ${char.collection}</span>
-                <span><strong>Textures:</strong> ${char.texturesCount}</span>
-                <span><strong>Motions:</strong> ${char.motionCount}</span>
-                <span><strong>SDK:</strong> Cubism ${char.version}</span>
+                <span><strong>Item ID:</strong> ${char.item_id}</span>
+                <span><a href="${char.source_url}" target="_blank" style="color:var(--accent-gold);text-decoration:none;">View on Nizima ↗</a></span>
             `;
 
             const tags = tagsCache[char.id] || [];
