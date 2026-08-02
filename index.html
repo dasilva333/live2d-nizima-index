@@ -81,35 +81,32 @@
 
         .search-controls {
             display: flex;
-            align-items: center;
             gap: 15px;
-            flex-wrap: wrap;
+            align-items: center;
         }
 
         .search-input {
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid var(--glass-border);
-            color: white;
-            padding: 10px 20px;
-            border-radius: 25px;
-            font-family: 'Outfit', sans-serif;
-            font-size: 0.9rem;
+            padding: 10px 18px;
+            border-radius: 20px;
+            color: #fff;
+            font-family: inherit;
+            width: 300px;
             outline: none;
-            width: 280px;
             transition: all 0.3s ease;
         }
 
         .search-input:focus {
             border-color: var(--accent-gold);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
             background: rgba(255, 255, 255, 0.08);
-            box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
         }
 
-        /* Stats bar */
         .stats-bar {
-            background: rgba(0, 0, 0, 0.3);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
-            padding: 12px 40px;
+            background: rgba(20, 53, 55, 0.2);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 10px 40px;
             font-size: 0.85rem;
             color: var(--text-muted);
         }
@@ -118,14 +115,14 @@
             max-width: 1400px;
             margin: 0 auto;
             display: flex;
-            gap: 30px;
+            gap: 25px;
             flex-wrap: wrap;
         }
 
         .stat-item {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
         }
 
         .stat-val {
@@ -133,264 +130,232 @@
             font-weight: 600;
         }
 
-        /* Filter Pills */
         .filter-section {
             max-width: 1400px;
-            width: 100%;
-            margin: 25px auto 0;
+            margin: 20px auto 10px;
             padding: 0 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .filter-group-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .filter-row {
             display: flex;
             gap: 10px;
             flex-wrap: wrap;
         }
 
         .filter-pill {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            color: var(--text-muted);
-            padding: 8px 18px;
-            border-radius: 20px;
-            font-size: 0.85rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--glass-border);
+            color: #ccc;
+            padding: 6px 14px;
+            border-radius: 15px;
+            font-size: 0.8rem;
             cursor: pointer;
-            transition: all 0.3s ease;
+            transition: all 0.2s ease;
         }
 
-        .filter-pill.active, .filter-pill:hover {
-            background: rgba(212, 175, 55, 0.15);
+        .filter-pill:hover {
             border-color: var(--accent-gold);
-            color: var(--accent-gold);
+            color: #fff;
+            background: rgba(212, 175, 55, 0.1);
         }
 
-        /* Layout Main Containers */
+        .filter-pill.active {
+            background: var(--accent-gold);
+            color: #000;
+            font-weight: 600;
+            border-color: var(--accent-gold);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+        }
+
         main {
-            flex: 1;
             max-width: 1400px;
-            width: 100%;
-            margin: 0 auto;
-            padding: 30px 40px 60px;
-            display: flex;
-            flex-direction: column;
+            margin: 20px auto 40px;
+            padding: 0 40px;
+            flex: 1;
         }
 
-        /* Character Grid */
         #character-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-            gap: 25px;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
         }
 
         .card {
             background: var(--card-bg);
             border: 1px solid var(--glass-border);
-            border-radius: 16px;
+            border-radius: 12px;
             overflow: hidden;
-            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
             display: flex;
             flex-direction: column;
-            cursor: pointer;
-            position: relative;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
         }
 
         .card:hover {
-            transform: translateY(-6px);
+            transform: translateY(-4px);
             border-color: var(--accent-gold);
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(212, 175, 55, 0.15);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5), 0 0 15px rgba(212, 175, 55, 0.15);
         }
 
         .card-thumb {
             width: 100%;
-            height: 280px;
-            background: radial-gradient(circle, rgba(20, 53, 55, 0.25) 0%, rgba(0, 0, 0, 0.5) 100%);
+            aspect-ratio: 1;
+            background: rgba(0, 0, 0, 0.3);
+            position: relative;
             display: flex;
             align-items: center;
             justify-content: center;
-            position: relative;
-            overflow: hidden;
-            padding: 10px;
         }
 
         .card-thumb img {
             width: 100%;
             height: 100%;
             object-fit: contain;
-            object-position: center;
-            transition: transform 0.4s ease;
-        }
-
-        .card:hover .card-thumb img {
-            transform: scale(1.06);
         }
 
         .card-body {
-            padding: 18px;
+            padding: 12px 15px;
             display: flex;
             flex-direction: column;
-            gap: 8px;
-            background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8));
-            flex: 1;
-        }
-
-        .card-title {
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: #fff;
-        }
-
-        .card-meta {
-            display: flex;
-            justify-content: space-between;
-            font-size: 0.8rem;
-            color: var(--text-muted);
+            gap: 6px;
         }
 
         .badge {
-            background: rgba(212, 175, 55, 0.12);
+            font-size: 0.68rem;
             color: var(--accent-gold);
-            padding: 3px 10px;
-            border-radius: 6px;
-            font-size: 0.72rem;
-            border: 1px solid rgba(212, 175, 55, 0.25);
-            align-self: flex-start;
             text-transform: uppercase;
             letter-spacing: 0.05em;
         }
 
-        /* Lightbox Modal CSS */
+        .tier-badge {
+            font-size: 0.7rem;
+            padding: 2px 8px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ddd;
+            width: fit-content;
+        }
+
+        .card-title {
+            font-weight: 600;
+            font-size: 0.95rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .card-meta {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+            margin-top: 4px;
+        }
+
+        /* Lightbox Modal */
         .lightbox-modal {
-            display: none;
             position: fixed;
-            z-index: 1000;
-            left: 0;
             top: 0;
-            width: 100%;
-            height: 100%;
-            overflow: auto;
-            background-color: rgba(0, 0, 0, 0.88);
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(3, 7, 8, 0.85);
             backdrop-filter: blur(12px);
+            z-index: 1000;
+            display: flex;
             align-items: center;
             justify-content: center;
             opacity: 0;
+            pointer-events: none;
             transition: opacity 0.3s ease;
         }
 
         .lightbox-modal.active {
-            display: flex;
             opacity: 1;
+            pointer-events: auto;
         }
 
         .lightbox-content-container {
-            position: relative;
-            max-width: 900px;
+            background: rgba(10, 18, 20, 0.95);
+            border: 1px solid var(--accent-gold);
+            border-radius: 16px;
             width: 90%;
-            max-height: 90vh;
+            max-width: 900px;
+            max-height: 85vh;
             display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 20px;
-            background: rgba(10, 15, 18, 0.95);
-            border: 1px solid var(--glass-border);
-            border-radius: 20px;
-            padding: 30px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.15);
-            transform: scale(0.92);
-            transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
-            overflow-y: auto;
-        }
-
-        .lightbox-modal.active .lightbox-content-container {
-            transform: scale(1);
-        }
-
-        .lightbox-img-wrapper {
-            width: 100%;
-            max-height: 50vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: radial-gradient(circle, rgba(20, 53, 55, 0.3) 0%, rgba(0, 0, 0, 0.4) 100%);
-            border-radius: 12px;
-            padding: 15px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-
-        .lightbox-img {
-            max-width: 100%;
-            max-height: 48vh;
-            object-fit: contain;
-            filter: drop-shadow(0 10px 25px rgba(0,0,0,0.7));
+            overflow: hidden;
+            box-shadow: 0 0 40px rgba(212, 175, 55, 0.25);
+            position: relative;
         }
 
         .lightbox-close {
             position: absolute;
-            top: 20px;
-            right: 25px;
-            color: #ccc;
-            font-size: 32px;
-            font-weight: bold;
+            top: 15px;
+            right: 20px;
+            font-size: 1.8rem;
+            color: var(--text-muted);
             cursor: pointer;
-            transition: color 0.3s ease;
-            z-index: 1010;
-            line-height: 1;
+            z-index: 10;
+            transition: color 0.2s ease;
         }
 
         .lightbox-close:hover {
             color: var(--accent-gold);
         }
 
+        .lightbox-img-wrapper {
+            flex: 1;
+            background: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 75vh;
+            object-fit: contain;
+        }
+
         .lightbox-caption {
-            text-align: center;
-            width: 100%;
+            flex: 1;
+            padding: 30px;
             display: flex;
             flex-direction: column;
-            align-items: center;
-            gap: 12px;
-        }
-
-        #lightbox-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
-            color: var(--accent-gold);
-            margin: 0;
-        }
-
-        #lightbox-subtitle {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            display: flex;
             gap: 15px;
-            flex-wrap: wrap;
-            justify-content: center;
+            overflow-y: auto;
         }
 
-        .lightbox-tags-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px;
-            margin-top: 5px;
-            max-height: 120px;
-            overflow-y: auto;
-            padding: 5px;
+        .lightbox-caption h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-gold);
+            font-size: 1.6rem;
         }
 
         .lightbox-tag-pill {
-            font-size: 0.72rem;
-            background: rgba(212, 175, 55, 0.08);
+            display: inline-block;
+            font-size: 0.75rem;
+            background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(212, 175, 55, 0.2);
             color: #e2e8f0;
             padding: 4px 10px;
             border-radius: 12px;
-            transition: all 0.2s ease;
         }
 
-        .lightbox-tag-pill:hover {
-            border-color: var(--accent-gold);
-            color: var(--accent-gold);
-            background: rgba(212, 175, 55, 0.18);
-        }
-
-        /* Footer */
         footer {
             border-top: 1px solid var(--glass-border);
             padding: 30px 40px;
@@ -410,28 +375,46 @@
                 <div class="subtitle">Interactive Character Catalog & Showcase</div>
             </div>
             <div class="search-controls">
-                <input type="text" id="search-input" class="search-input" placeholder="Search by model ID or AI tag..." oninput="applyFilters()">
+                <input type="text" id="search-input" class="search-input" placeholder="Search by ID, title, or AI tag..." oninput="applyFilters()">
             </div>
         </div>
     </header>
 
     <div class="stats-bar">
         <div class="stats-content">
-            <div class="stat-item">Models: <span class="stat-val" id="stat-models">417</span></div>
-            <div class="stat-item">Collections: <span class="stat-val">6</span></div>
-            <div class="stat-item">AI Tags Cached: <span class="stat-val" id="stat-tags">408</span></div>
+            <div class="stat-item">Models: <span class="stat-val" id="stat-models">0</span></div>
+            <div class="stat-item">Collections: <span class="stat-val" id="stat-cols">7</span></div>
+            <div class="stat-item">AI Tags Cached: <span class="stat-val" id="stat-tags">0</span></div>
             <div class="stat-item">Engine: <span class="stat-val">Cubism 3/4 SDK</span></div>
         </div>
     </div>
 
-    <div class="filter-section" id="filter-pills">
-        <button class="filter-pill active" onclick="setCollection('All', this)">All (417)</button>
-        <button class="filter-pill" onclick="setCollection('Shinobu Collection', this)">Shinobu I (201)</button>
-        <button class="filter-pill" onclick="setCollection('Shinobu Second Collection', this)">Shinobu II (110)</button>
-        <button class="filter-pill" onclick="setCollection('Richard Collection', this)">Richard (86)</button>
-        <button class="filter-pill" onclick="setCollection('Initial Batch', this)">Initial Batch (11)</button>
-        <button class="filter-pill" onclick="setCollection('Kyo Collection', this)">Kyo (7)</button>
-        <button class="filter-pill" onclick="setCollection('Nana Collection', this)">Nana (2)</button>
+    <div class="filter-section">
+        <!-- Exclusivity Tier Filters -->
+        <div>
+            <div class="filter-group-title">🏆 Exclusivity Tiers</div>
+            <div class="filter-row" id="tier-pills">
+                <button class="filter-pill active" onclick="setTier('All', this)">All Tiers</button>
+                <button class="filter-pill" onclick="setTier('👑 Vaulted (Sold Out)', this)">👑 Vaulted</button>
+                <button class="filter-pill" onclick="setTier('💎 Exclusive 1-of-1', this)">💎 Exclusive 1-of-1</button>
+                <button class="filter-pill" onclick="setTier('🌸 Common Mass Edition', this)">🌸 Common Edition</button>
+            </div>
+        </div>
+
+        <!-- Collection Filters -->
+        <div>
+            <div class="filter-group-title">📂 Collections</div>
+            <div class="filter-row" id="collection-pills">
+                <button class="filter-pill active" onclick="setCollection('All', this)">All Collections</button>
+                <button class="filter-pill" onclick="setCollection('Poller Collection', this)">Poller Collection</button>
+                <button class="filter-pill" onclick="setCollection('Shinobu Second Collection', this)">Shinobu II</button>
+                <button class="filter-pill" onclick="setCollection('Shinobu Collection', this)">Shinobu I</button>
+                <button class="filter-pill" onclick="setCollection('Richard Collection', this)">Richard</button>
+                <button class="filter-pill" onclick="setCollection('Initial Batch', this)">Initial Batch</button>
+                <button class="filter-pill" onclick="setCollection('Kyo Collection', this)">Kyo</button>
+                <button class="filter-pill" onclick="setCollection('Nana Collection', this)">Nana</button>
+            </div>
+        </div>
     </div>
 
     <main>
@@ -454,13 +437,14 @@
     </div>
 
     <footer>
-        Nizima Live2D Archive &bull; Catalogs 417 Live2D Cubism Models across 6 Collections &bull; Built with 🌸 Antigravity
+        Nizima Live2D Archive &bull; Catalogs Live2D Cubism Models across Exclusivity Tiers &bull; Built with 🌸 Antigravity
     </footer>
 
     <script>
         let allCharacters = [];
         let tagsCache = {};
         let activeCollection = 'All';
+        let activeTier = 'All';
 
         async function initCatalog() {
             try {
@@ -482,28 +466,38 @@
 
         function setCollection(colName, element) {
             activeCollection = colName;
-            document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('#collection-pills .filter-pill').forEach(p => p.classList.remove('active'));
+            element.classList.add('active');
+            applyFilters();
+        }
+
+        function setTier(tierName, element) {
+            activeTier = tierName;
+            document.querySelectorAll('#tier-pills .filter-pill').forEach(p => p.classList.remove('active'));
             element.classList.add('active');
             applyFilters();
         }
 
         function resetFilters() {
             document.getElementById('search-input').value = '';
-            setCollection('All', document.querySelector('.filter-pill'));
+            setCollection('All', document.querySelector('#collection-pills .filter-pill'));
+            setTier('All', document.querySelector('#tier-pills .filter-pill'));
         }
 
         function applyFilters() {
             const query = document.getElementById('search-input').value.toLowerCase().trim();
             const filtered = allCharacters.filter(c => {
-                const matchesCol = activeCollection === 'All' || c.collection === activeCollection;
+                const matchesCol  = activeCollection === 'All' || c.collection === activeCollection;
+                const matchesTier = activeTier === 'All' || c.tier === activeTier;
                 
-                const tags = tagsCache[c.id] || [];
+                const tags = c.tags || tagsCache[c.id] || [];
                 const matchesSearch = !query || 
                     c.id.toLowerCase().includes(query) || 
                     c.item_id.toLowerCase().includes(query) ||
+                    (c.title && c.title.toLowerCase().includes(query)) ||
                     tags.some(t => t.toLowerCase().includes(query));
 
-                return matchesCol && matchesSearch;
+                return matchesCol && matchesTier && matchesSearch;
             });
             renderGrid(filtered);
         }
@@ -523,8 +517,8 @@
             }
 
             grid.innerHTML = list.map(c => {
-                const thumbPath = `thumbnails/${c.id}.png`;
-                const label = c.id.replace('nizima_', '#');
+                const thumbPath = c.thumbnail || `thumbnails/${c.id}.png`;
+                const label = c.title ? c.title : `Model #${c.item_id}`;
 
                 return `
                     <div class="card" onclick="openModal('${c.id}')">
@@ -534,8 +528,9 @@
                         <div class="card-body">
                             <div class="badge">${c.collection}</div>
                             <div class="card-title">${label}</div>
+                            <div class="tier-badge">${c.tier || '💎 Exclusive 1-of-1'}</div>
                             <div class="card-meta">
-                                <span>${c.collection}</span>
+                                <span>#${c.item_id}</span>
                                 <span><a href="${c.source_url}" target="_blank" style="color:var(--accent-gold);text-decoration:none;" onclick="event.stopPropagation()">nizima ↗</a></span>
                             </div>
                         </div>
@@ -554,16 +549,17 @@
             const subtitle = document.getElementById('lightbox-subtitle');
             const tagsContainer = document.getElementById('lightbox-tags');
 
-            img.src = `thumbnails/${char.id}.png`;
-            title.innerText = char.id.replace('nizima_', 'Model #');
+            img.src = char.thumbnail || `thumbnails/${char.id}.png`;
+            title.innerText = char.title || `Model #${char.item_id}`;
 
             subtitle.innerHTML = `
-                <span><strong>Collection:</strong> ${char.collection}</span>
-                <span><strong>Item ID:</strong> ${char.item_id}</span>
-                <span><a href="${char.source_url}" target="_blank" style="color:var(--accent-gold);text-decoration:none;">View on Nizima ↗</a></span>
+                <div style="margin-bottom:6px;"><strong>Collection:</strong> ${char.collection}</div>
+                <div style="margin-bottom:6px;"><strong>Exclusivity Tier:</strong> ${char.tier || '💎 Exclusive 1-of-1'}</div>
+                <div style="margin-bottom:6px;"><strong>Item ID:</strong> ${char.item_id}</div>
+                <div><a href="${char.source_url}" target="_blank" style="color:var(--accent-gold);text-decoration:none;">View on Nizima ↗</a></div>
             `;
 
-            const tags = tagsCache[char.id] || [];
+            const tags = char.tags || tagsCache[char.id] || [];
             if (tags.length > 0) {
                 tagsContainer.innerHTML = tags.map(t => `<span class="lightbox-tag-pill">${t}</span>`).join('');
             } else {
@@ -582,9 +578,7 @@
 
         window.onclick = function(event) {
             const modal = document.getElementById('lightbox-modal');
-            if (event.target === modal) {
-                closeModal();
-            }
+            if (event.target === modal) closeModal();
         };
 
         document.onkeydown = function(e) {

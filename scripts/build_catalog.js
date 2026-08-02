@@ -2,9 +2,11 @@ import fs from 'fs';
 import path from 'path';
 
 const BASE_NIZIMA_DIR = 'C:\\Users\\h4rdc\\Documents\\Github\\coding-agent\\VRMs\\nizima';
-const INDEX_DIR = 'C:\\Users\\h4rdc\\Documents\\Github\\coding-agent\\VRMs\\live2d-nizima-index';
-const THUMBNAILS_DIR = path.join(INDEX_DIR, 'thumbnails');
+const INDEX_DIR       = 'C:\\Users\\h4rdc\\Documents\\Github\\coding-agent\\VRMs\\live2d-nizima-index';
+const THUMBNAILS_DIR  = path.join(INDEX_DIR, 'thumbnails');
 const TAGS_CACHE_PATH = path.join(INDEX_DIR, 'tags_cache.json');
+const META_STORE_DIR  = path.join(BASE_NIZIMA_DIR, 'metadata_store', 'json');
+const DOWNLOADS_DIR   = path.join(BASE_NIZIMA_DIR, 'poller', 'downloads');
 
 const COLLECTIONS = [
     { name: 'Initial Batch',             folder: 'initial_collection' },
@@ -13,43 +15,43 @@ const COLLECTIONS = [
     { name: 'Shinobu Collection',        folder: 'shinobu_collection' },
     { name: 'Nana Collection',           folder: 'nana_collection' },
     { name: 'Shinobu Second Collection', folder: 'shinobu_second_collection' },
+    { name: 'Poller Collection',         folder: 'poller_collection' },
 ];
 
-function cleanJsonString(str) {
-    if (str.charCodeAt(0) === 0xFEFF) str = str.slice(1);
-    str = str.replace(/(?:^|[^:])\/\/.*$/gm, '');
-    str = str.replace(/\/\*[\s\S]*?\*\//g, '');
-    str = str.replace(/,(\s*[\]}])/g, '$1');
-    return str;
-}
-
-function findModel3Recursive(dir) {
-    try {
-        const entries = fs.readdirSync(dir, { withFileTypes: true });
-        for (const e of entries) {
-            if (e.isFile() && e.name.endsWith('.model3.json')) return path.join(dir, e.name);
-        }
-        for (const e of entries) {
-            if (e.isDirectory()) {
-                const res = findModel3Recursive(path.join(dir, e.name));
-                if (res) return res;
-            }
-        }
-    } catch (_) {}
+function loadMetadata(itemId) {
+    // Check poller downloads sidecar
+    const sidecarPath = path.join(DOWNLOADS_DIR, `nizima_${itemId}.json`);
+    if (fs.existsSync(sidecarPath)) {
+        try { return JSON.parse(fs.readFileSync(sidecarPath, 'utf-8')); } catch (_) {}
+    }
+    // Check metadata_store/json
+    const storePath = path.join(META_STORE_DIR, `${itemId}.json`);
+    if (fs.existsSync(storePath)) {
+        try { return JSON.parse(fs.readFileSync(storePath, 'utf-8')); } catch (_) {}
+    }
     return null;
 }
 
-function parseModel3(model3Path) {
-    try {
-        const raw = fs.readFileSync(model3Path, 'utf-8');
-        return JSON.parse(cleanJsonString(raw));
-    } catch (_) { return null; }
+function determineTier(meta) {
+    if (!meta) return { tierName: '💎 Exclusive 1-of-1', code: 'EXCLUSIVE_1OF1' };
+
+    const isBlocked   = meta.isBlocked === true;
+    const canPurchase = meta.canPurchase !== false;
+    const isViewOnly  = meta.isViewOnly === true;
+    const isLimited   = meta.isLimitedAmount === true;
+    const limitedNum  = typeof meta.limitedNumber === 'number' ? meta.limitedNumber : (isLimited ? 1 : 0);
+    const isSold      = meta.isSoldAtLeastOne === true;
+
+    if (isBlocked || !canPurchase) return { tierName: '🔴 Mythic Extinct', code: 'MYTHIC' };
+    if (isViewOnly || (isLimited && limitedNum === 1 && isSold)) return { tierName: '👑 Vaulted (Sold Out)', code: 'VAULTED' };
+    if (isLimited && limitedNum === 1 && !isSold) return { tierName: '💎 Exclusive 1-of-1', code: 'EXCLUSIVE_1OF1' };
+    if (isLimited && limitedNum > 1) return { tierName: '🔷 Limited Batch', code: 'LIMITED_BATCH' };
+    return { tierName: '🌸 Common Mass Edition', code: 'COMMON' };
 }
 
 async function main() {
-    console.log('🚀 Building Nizima catalog...');
+    console.log('🚀 Building Nizima catalog with Exclusivity Tiers...');
 
-    // Load tags cache
     let tagsCache = {};
     if (fs.existsSync(TAGS_CACHE_PATH)) {
         tagsCache = JSON.parse(fs.readFileSync(TAGS_CACHE_PATH, 'utf-8'));
@@ -62,7 +64,7 @@ async function main() {
 
     for (const col of COLLECTIONS) {
         const colDir = path.join(BASE_NIZIMA_DIR, col.folder);
-        if (!fs.existsSync(colDir)) { console.log(`  Skipping missing: ${col.folder}`); continue; }
+        if (!fs.existsSync(colDir)) continue;
 
         const zips = fs.readdirSync(colDir).filter(f => f.endsWith('.zip'));
         totalZips += zips.length;
@@ -72,21 +74,24 @@ async function main() {
             const itemId = zip.replace(/^nizima_/, '').replace(/\.zip$/, '');
             const thumbPath = path.join(THUMBNAILS_DIR, `nizima_${itemId}.png`);
             const hasThumb = fs.existsSync(thumbPath);
-            const tagArray = tagsCache[`nizima_${itemId}`] || tagsCache[itemId] || null;
-            const tagEntry = tagArray ? { tags: tagArray, rating: null } : null;
+            const tagArray = tagsCache[`nizima_${itemId}`] || tagsCache[itemId] || [];
 
-            // Try to get metadata from an unpacked copy if one exists (it won't now), 
-            // or from the zip-adjacent model3 — we'll just build from what we have
+            const meta = loadMetadata(itemId);
+            const tierInfo = determineTier(meta);
+
             const entry = {
                 id: `nizima_${itemId}`,
                 item_id: itemId,
+                title: meta?.title || `Model #${itemId}`,
                 collection: col.name,
                 folder: col.folder,
+                tier: tierInfo.tierName,
+                tier_code: tierInfo.code,
                 zip: `nizima/${col.folder}/${zip}`,
                 thumbnail: hasThumb ? `thumbnails/nizima_${itemId}.png` : null,
-                tags: tagEntry ? tagEntry.tags : [],
-                rating: tagEntry ? tagEntry.rating : null,
+                tags: tagArray,
                 source_url: `https://nizima.com/Item/DetailItem/${itemId}`,
+                has_source_files: !!(meta?.itemContentDetails && meta?.itemContentDetails['オリジナルデータ'])
             };
 
             characterList.push(entry);
@@ -94,13 +99,13 @@ async function main() {
                 collection: col.folder,
                 zip: zip,
                 item_id: itemId,
+                tier: tierInfo.tierName,
                 has_thumbnail: hasThumb,
-                tag_count: (entry.tags || []).length,
+                tag_count: tagArray.length,
             };
         }
     }
 
-    // Write outputs
     const charListPath = path.join(INDEX_DIR, 'character_list.json');
     const fileMapPath  = path.join(INDEX_DIR, 'file_map.json');
 
