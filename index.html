@@ -390,6 +390,17 @@
     </div>
 
     <div class="filter-section">
+        <!-- Gender Filters -->
+        <div>
+            <div class="filter-group-title">👤 Model Gender</div>
+            <div class="filter-row" id="gender-pills">
+                <button class="filter-pill active" onclick="setGender('All', this)">All Genders</button>
+                <button class="filter-pill" onclick="setGender('Female 👩', this)">Female 👩</button>
+                <button class="filter-pill" onclick="setGender('Male 👨', this)">Male 👨</button>
+                <button class="filter-pill" onclick="setGender('Unspecified / Item 📦', this)">Items / Other 📦</button>
+            </div>
+        </div>
+
         <!-- Exclusivity Tier Filters -->
         <div>
             <div class="filter-group-title">🏆 Exclusivity Tiers</div>
@@ -445,6 +456,7 @@
         let tagsCache = {};
         let activeCollection = 'All';
         let activeTier = 'All';
+        let activeGender = 'All';
 
         async function initCatalog() {
             try {
@@ -478,17 +490,26 @@
             applyFilters();
         }
 
+        function setGender(genderName, element) {
+            activeGender = genderName;
+            document.querySelectorAll('#gender-pills .filter-pill').forEach(p => p.classList.remove('active'));
+            element.classList.add('active');
+            applyFilters();
+        }
+
         function resetFilters() {
             document.getElementById('search-input').value = '';
             setCollection('All', document.querySelector('#collection-pills .filter-pill'));
             setTier('All', document.querySelector('#tier-pills .filter-pill'));
+            setGender('All', document.querySelector('#gender-pills .filter-pill'));
         }
 
         function applyFilters() {
             const query = document.getElementById('search-input').value.toLowerCase().trim();
             const filtered = allCharacters.filter(c => {
-                const matchesCol  = activeCollection === 'All' || c.collection === activeCollection;
-                const matchesTier = activeTier === 'All' || c.tier === activeTier;
+                const matchesCol    = activeCollection === 'All' || c.collection === activeCollection;
+                const matchesTier   = activeTier === 'All' || c.tier === activeTier;
+                const matchesGender = activeGender === 'All' || c.gender === activeGender;
                 
                 const tags = c.tags || tagsCache[c.id] || [];
                 const matchesSearch = !query || 
@@ -497,7 +518,7 @@
                     (c.title && c.title.toLowerCase().includes(query)) ||
                     tags.some(t => t.toLowerCase().includes(query));
 
-                return matchesCol && matchesTier && matchesSearch;
+                return matchesCol && matchesTier && matchesGender && matchesSearch;
             });
             renderGrid(filtered);
         }
@@ -528,7 +549,10 @@
                         <div class="card-body">
                             <div class="badge">${c.collection}</div>
                             <div class="card-title">${label}</div>
-                            <div class="tier-badge">${c.tier || '💎 Exclusive 1-of-1'}</div>
+                            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                                <div class="tier-badge">${c.tier || '💎 Exclusive 1-of-1'}</div>
+                                <div class="tier-badge" style="border-color:rgba(212,175,55,0.3);color:var(--accent-gold);">${c.gender || 'Female 👩'}</div>
+                            </div>
                             <div class="card-meta">
                                 <span>#${c.item_id}</span>
                                 <span><a href="${c.source_url}" target="_blank" style="color:var(--accent-gold);text-decoration:none;" onclick="event.stopPropagation()">nizima ↗</a></span>
@@ -555,6 +579,7 @@
             subtitle.innerHTML = `
                 <div style="margin-bottom:6px;"><strong>Collection:</strong> ${char.collection}</div>
                 <div style="margin-bottom:6px;"><strong>Exclusivity Tier:</strong> ${char.tier || '💎 Exclusive 1-of-1'}</div>
+                <div style="margin-bottom:6px;"><strong>Gender:</strong> ${char.gender || 'Female 👩'}</div>
                 <div style="margin-bottom:6px;"><strong>Item ID:</strong> ${char.item_id}</div>
                 <div><a href="${char.source_url}" target="_blank" style="color:var(--accent-gold);text-decoration:none;">View on Nizima ↗</a></div>
             `;

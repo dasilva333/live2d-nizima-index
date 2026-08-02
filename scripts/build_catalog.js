@@ -49,8 +49,23 @@ function determineTier(meta) {
     return { tierName: '🌸 Common Mass Edition', code: 'COMMON' };
 }
 
+function detectGender(meta, tagArray) {
+    const officialTags = (meta?.tagList || []).map(t => t.name);
+    const title = meta?.title || '';
+
+    const femaleOfficial = officialTags.some(t => ['女の子', '女性', '少女', '女子'].includes(t)) || /女の子|女性|少女|女子/.test(title);
+    const maleOfficial   = officialTags.some(t => ['男の子', '男性', 'イケメン', '男の娘', 'ショタ'].includes(t)) || /男の子|男性|イケメン|ショタ/.test(title);
+
+    const is1girl = tagArray.includes('1girl');
+    const is1boy  = tagArray.includes('1boy');
+
+    if (maleOfficial || is1boy) return 'Male 👨';
+    if (femaleOfficial || is1girl) return 'Female 👩';
+    return 'Unspecified / Item 📦';
+}
+
 async function main() {
-    console.log('🚀 Building Nizima catalog with Exclusivity Tiers...');
+    console.log('🚀 Building Nizima catalog with Exclusivity Tiers & Gender Detection...');
 
     let tagsCache = {};
     if (fs.existsSync(TAGS_CACHE_PATH)) {
@@ -78,6 +93,7 @@ async function main() {
 
             const meta = loadMetadata(itemId);
             const tierInfo = determineTier(meta);
+            const gender = detectGender(meta, tagArray);
 
             const entry = {
                 id: `nizima_${itemId}`,
@@ -87,6 +103,7 @@ async function main() {
                 folder: col.folder,
                 tier: tierInfo.tierName,
                 tier_code: tierInfo.code,
+                gender: gender,
                 zip: `nizima/${col.folder}/${zip}`,
                 thumbnail: hasThumb ? `thumbnails/nizima_${itemId}.png` : null,
                 tags: tagArray,
@@ -100,6 +117,7 @@ async function main() {
                 zip: zip,
                 item_id: itemId,
                 tier: tierInfo.tierName,
+                gender: gender,
                 has_thumbnail: hasThumb,
                 tag_count: tagArray.length,
             };
